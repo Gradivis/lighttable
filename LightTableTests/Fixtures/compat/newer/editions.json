@@ -1,0 +1,23 @@
+{
+  "editions" : {
+    "9f2c4e1a0b7d3c5e8f6a1b2c3d4e5f60718293a4b5c6d7e8f9a0b1c2d3e4f5a6" : {
+      "paths" : [
+        "/Users/someone/Photography/Finals/Rooftops/Finals/IMG_0001.jpg"
+      ],
+      "prints" : [
+        {
+          "certificate" : {
+            "serial" : "COA-0001"
+          },
+          "created" : "2027-03-01T10:00:00Z",
+          "id" : "later-1",
+          "kind" : "public",
+          "number" : 1,
+          "state" : "sold"
+        }
+      ],
+      "size" : 12
+    }
+  },
+  "version" : 2
+}

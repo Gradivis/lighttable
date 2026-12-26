@@ -1,0 +1,35 @@
+{
+  "originals" : {
+    "2026-06-25/IMG_0001.CR2" : {
+      "bodySerial" : "012345",
+      "captured" : "2026:06:25 22:03:17",
+      "fileNumber" : 1,
+      "imageUniqueID" : null,
+      "ingested" : "2026-06-09T10:13:20Z",
+      "mtime" : "2026-06-09T10:13:20Z",
+      "name" : "IMG_0001.CR2",
+      "sha256" : "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "shutterCount" : 9758,
+      "size" : 25000000,
+      "source" : "/Volumes/EOS_DIGITAL/DCIM/100CANON",
+      "stem" : "IMG_0001"
+    },
+    "2026-06-25/IMG_0003.JPG" : {
+      "bodySerial" : null,
+      "captured" : null,
+      "fileNumber" : 3,
+      "imageUniqueID" : "abc",
+      "ingested" : "2026-06-09T10:13:20Z",
+      "mtime" : "2026-06-09T10:13:20Z",
+      "name" : "IMG_0003.JPG",
+      "removed" : "2026-06-09T10:13:20Z",
+      "sha256" : "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "shutterCount" : null,
+      "size" : 4000000,
+      "source" : "/Volumes/EOS_DIGITAL/DCIM/100CANON",
+      "stem" : "IMG_0003"
+    }
+  },
+  "photoshoot" : "6f1c2a10-0000-4000-8000-000000000046",
+  "version" : 1
+}

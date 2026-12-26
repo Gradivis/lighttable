@@ -1,0 +1,11 @@
+{
+  "created": "2026-06-09T10:13:20Z",
+  "email": "anna@example.com",
+  "exclusiveAgency": true,
+  "id": "northlight-images",
+  "name": "Northlight Images",
+  "notes": "Fixture client",
+  "persona": "fixture",
+  "phone": "+351 000 000 000",
+  "version": 1
+}

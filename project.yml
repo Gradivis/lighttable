@@ -1,0 +1,195 @@
+name: LightTable
+options:
+  bundleIdPrefix: com.hyperhumans
+  deploymentTarget:
+    macOS: "26.0"
+  createIntermediateGroups: true
+
+# S1: the render engine seam.
+packages:
+  LightTableKit:
+    path: LightTableKit
+  # V1: photo analysis shared with Mobile, which owns it. Check LightTable Mobile out beside this
+  # repository, as ../lighttable-mobile.
+  PhotoSense:
+    path: ../lighttable-mobile/Packages/PhotoSense
+  # COL-M2: the collage layouts, recipe and render, shared with Mobile, which owns it (same checkout rule as PhotoSense).
+  CollageKit:
+    path: ../lighttable-mobile/Packages/CollageKit
+
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    MARKETING_VERSION: "1.1"
+    CURRENT_PROJECT_VERSION: "1"
+    # Project default is ad hoc: the tests (no host app) stay ad-hoc; the app overrides this below (docs/SIGNING.md).
+    CODE_SIGN_IDENTITY: "-"
+    CODE_SIGN_STYLE: Manual
+    # A Debug app build's identity. Debug builds use the same Team-ID certificate as Release, so the Keychain partition
+    # stays stable across rebuilds (docs/SIGNING.md). Pass LT_DEBUG_SIGN_IDENTITY=- to go back to ad hoc,
+    # e.g. on a machine without the certificate.
+    LT_DEBUG_SIGN_IDENTITY: "Apple Development: info@gradivis.com"
+    # Alpha 38: the bundled libwebp (vendor/libwebp), linked statically through its module map, for WebP previews.
+    # S3b: the LightCraft engine (engine/, Rust), built by scripts/build-engine.sh before each target and linked
+    # statically through engine/include/module.modulemap (which also names the system frameworks it needs).
+    SWIFT_INCLUDE_PATHS: $(SRCROOT)/vendor/libwebp/include $(SRCROOT)/engine/include
+    # The engine's Rust build output, outside the repo and iCloud, the same default as scripts/build-engine.sh. Not a
+    # setting of its own: one here outranked the environment, so `LT_ENGINE_TARGET_DIR=<dir> xcodebuild` built and
+    # linked the shared default folder (a stale engine for G1d). Now the environment and an xcodebuild argument both work.
+    LIBRARY_SEARCH_PATHS: $(SRCROOT)/vendor/libwebp/lib $(LT_ENGINE_TARGET_DIR:default=$(SRCROOT)/../lighttable-engine-target)/aarch64-apple-darwin/release
+    # The engine build writes there and reads Cargo's caches in ~/.cargo.
+    ENABLE_USER_SCRIPT_SANDBOXING: NO
+    # The bundled libwebp is arm64 only, as are both Macs it runs on, so Release is no longer universal.
+    ARCHS: arm64
+
+targets:
+  LightTable:
+    type: application
+    platform: macOS
+    sources:
+      - path: LightTable
+      # Alpha 28: the contract templates seeded into Application Support/LightTable/Templates on first run.
+      - path: Resources/Templates
+        type: folder
+        buildPhase: resources
+      # Presets slice: two example presets seeded into Application Support/LightTable/Presets the first time it is missing.
+      - path: Resources/Presets
+        type: folder
+        buildPhase: resources
+      # SK2: the sample skin seeded into Application Support/LightTable/Skins the first time it is missing.
+      - path: Resources/Skins
+        type: folder
+        buildPhase: resources
+      # Slice RF1, Super Denoise: finish_dng.py, run with the RawForge venv's Python after RawForge's denoise.
+      - path: Resources/RawForge
+        type: folder
+        buildPhase: resources
+    dependencies:
+      - package: LightTableKit
+      - package: PhotoSense
+      - package: CollageKit
+    preBuildScripts:
+      - name: Build the engine
+        script: '"$SRCROOT/scripts/build-engine.sh"'
+        basedOnDependencyAnalysis: false
+    # Neural heal brush: the LaMa model (outside git) into Resources, hash-checked; the build fails clearly without it.
+    # Runs every build (the source is a folder outside the project, so Xcode cannot track it); the script skips the copy
+    # when the bundle already holds the right hash.
+    postCompileScripts:
+      - name: Copy the LaMa model
+        script: '"$SRCROOT/scripts/copy-model.sh"'
+        basedOnDependencyAnalysis: false
+    # Open With LightTable (alpha 22): an Alternate viewer for photos, never made their default app. QUICK-RAW: the
+    # default editor for camera RAW (the user sets it in Finder's Get Info; macOS never switches it by itself).
+    info:
+      path: LightTable/Info.plist
+      properties:
+        CFBundleShortVersionString: $(MARKETING_VERSION)
+        CFBundleVersion: $(CURRENT_PROJECT_VERSION)
+        CFBundleDocumentTypes:
+          - CFBundleTypeName: Camera RAW
+            CFBundleTypeRole: Editor
+            LSHandlerRank: Default
+            LSItemContentTypes: [public.camera-raw-image]
+          - CFBundleTypeName: Image
+            CFBundleTypeRole: Viewer
+            LSHandlerRank: Alternate
+            LSItemContentTypes: [public.jpeg, public.png, public.tiff, public.heic, org.webmproject.webp]
+        # OPEN1: Finder's right-click Services item; photos in no gallery go to the Randoms photoshoot (OpenInRandoms).
+        NSServices:
+          - NSMenuItem:
+              default: Open in LightTable
+            NSMessage: openInLightTable
+            NSPortName: LightTable
+            # Empty: shown for any selection of these file types (an NSTextContent context would filter Finder's out).
+            NSRequiredContext: {}
+            NSSendFileTypes: [public.jpeg, public.png, public.tiff, public.heic, org.webmproject.webp, public.camera-raw-image]
+        # OPEN1 (8): Sync Finals to Photos Now runs the finals-photos-sync job as LightTable's child, so macOS asks
+        # LightTable for Photos automation and for the deletion batch's Photos access.
+        NSAppleEventsUsageDescription: LightTable asks Photos to import your finals into the LightTable Finals album when you choose Sync Finals to Photos Now.
+        NSPhotoLibraryUsageDescription: Sync Finals to Photos Now removes replaced or deleted finals from the LightTable Finals album, after you confirm.
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.hyperhumans.lighttable
+        GENERATE_INFOPLIST_FILE: YES
+        ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME: AccentColor
+        ASSETCATALOG_COMPILER_APPICON_NAME: LightTable
+        INFOPLIST_KEY_CFBundleDisplayName: LightTable
+        INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.photography
+        INFOPLIST_KEY_NSHumanReadableCopyright: ""
+        # Not sandboxed in the prototype: Finals folders are picked with NSOpenPanel and remembered as plain bookmarks.
+        ENABLE_HARDENED_RUNTIME: NO
+        # The installed (Release) app is signed with the Team-ID Apple Development identity, so the Keychain partition
+        # (teamid:CFWYNR2SLG) and the designated requirement stay the same across builds. See docs/SIGNING.md.
+        CODE_SIGN_IDENTITY: "Apple Development: info@gradivis.com"
+      # Alpha 65: a Debug build (and every harness run of one) has its own bundle id, so UserDefaults.standard,
+      # @AppStorage and window frames go to its own defaults suite, never the installed app's. Release is unchanged.
+      # Debug signs with LT_DEBUG_SIGN_IDENTITY, which defaults to the same stable certificate as Release (override
+      # with LT_DEBUG_SIGN_IDENTITY=- for ad hoc). The test bundle below stays ad hoc.
+      configs:
+        Debug:
+          PRODUCT_BUNDLE_IDENTIFIER: com.hyperhumans.lighttable.debug
+          CODE_SIGN_IDENTITY: $(LT_DEBUG_SIGN_IDENTITY)
+  # Model tests compile the model sources straight in, with no host app, so running them never opens a window or
+  # reads the user's gallery list.
+  LightTableTests:
+    type: bundle.unit-test
+    platform: macOS
+    sources:
+      - path: LightTable/Model
+      - path: LightTable/Artemis
+      - path: LightTable/App/DevPublishTest.swift
+      - path: LightTable/Views/HoverMessageModifier.swift
+      # Masks step 2C: drawn off screen and clicked in the tests.
+      - path: LightTable/Views/MaskOverlay.swift
+      # Drawn off screen: the Presets box at its smallest, and full screen with and without its button.
+      - path: LightTable/Views/PresetsView.swift
+      - path: LightTable/Views/DockSidebar.swift
+      - path: LightTable/Views/PhotoOnlyView.swift
+      - path: LightTable/Views/BeforeAfterButton.swift
+      # The Export sheet at two sizes.
+      - path: LightTable/Views/ExportSheet.swift
+      - path: LightTable/Views/ExportPhotoList.swift
+      - path: LightTable/Views/ExportPreviewPane.swift
+      - path: LightTable/Views/ExportPresetViews.swift
+      - path: LightTable/Views/JobProgress.swift
+      # What those use; the few names from Theme.swift and OriginalLoupe.swift are in LightTableTests/ViewStandIns.swift.
+      - path: LightTable/Views/PanelHeader.swift
+      - path: LightTable/Views/PanelScrollers.swift
+      - path: LightTable/Views/ControlSliderRow.swift
+      - path: LightTable/Views/BasicTrackSlider.swift
+      - path: LightTable/Views/GlitchHighlight.swift
+      - path: LightTable/Views/SuperLoupeLens.swift
+      - path: LightTable/Views/ZoomEventCatcher.swift
+      - path: LightTableTests
+        # Alpha 47: the compat fixtures are read from the source tree by path, never copied into the bundle.
+        excludes:
+          - "Fixtures/**"
+    # The model sources compiled in import LightTableKit, so the tests link it too.
+    dependencies:
+      - package: LightTableKit
+      - package: PhotoSense
+      - package: CollageKit
+    # And the engine (EmbeddedRenderEngine is a model source). Cargo's lock keeps two runs at once safe.
+    preBuildScripts:
+      - name: Build the engine
+        script: '"$SRCROOT/scripts/build-engine.sh"'
+        basedOnDependencyAnalysis: false
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.hyperhumans.lighttable.tests
+        GENERATE_INFOPLIST_FILE: YES
+        # Points TMPDIR at one per-run folder and removes it at bundle end (LightTestRunRoot.swift).
+        INFOPLIST_KEY_NSPrincipalClass: LightTestRunRoot
+
+schemes:
+  LightTable:
+    build:
+      targets:
+        LightTable: all
+    run:
+      config: Debug
+    test:
+      config: Debug
+      targets:
+        - LightTableTests

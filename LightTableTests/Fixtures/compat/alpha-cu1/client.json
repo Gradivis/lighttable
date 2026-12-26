@@ -1,0 +1,11 @@
+{
+  "category": "agency",
+  "created": "2026-06-09T10:13:20Z",
+  "email": "desk@example.com",
+  "id": "harbour-agency",
+  "name": "Harbour Agency",
+  "notes": "Fixture client, an agency with a folder",
+  "persona": "fixture",
+  "phone": "+351 000 000 001",
+  "version": 1
+}

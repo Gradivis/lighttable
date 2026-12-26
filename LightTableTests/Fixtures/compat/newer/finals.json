@@ -1,0 +1,37 @@
+{
+  "addedLater": {
+    "meaning": "a field a newer LightTable writes"
+  },
+  "finals": {
+    "IMG_0001.jpg": {
+      "edits": "lightcraft",
+      "engine": "lightcraft-cli",
+      "exported": "2026-06-09T10:13:20Z",
+      "finalModified": 1781000200.25,
+      "finalSize": 9000000,
+      "original": "2026-06-25/IMG_0001.CR2",
+      "originalModified": 1781000000.123,
+      "originalSize": 25000000,
+      "sidecar": "2026-06-25/IMG_0001.xmp",
+      "sidecarModified": 1781000100.5,
+      "sidecarSize": 2048,
+      "source": "lighttable"
+    },
+    "IMG_0002.jpg": {
+      "edits": "none",
+      "engine": "unknown",
+      "exported": "2026-06-09T10:13:20Z",
+      "finalModified": 1781000300,
+      "finalSize": 3000000,
+      "original": "2026-06-25/IMG_0002.JPG",
+      "originalModified": 1781000000,
+      "originalSize": 4000000,
+      "sidecar": null,
+      "sidecarModified": null,
+      "sidecarSize": null,
+      "source": "unknown"
+    }
+  },
+  "photoshoot": "6f1c2a10-0000-4000-8000-000000000046",
+  "version": 99
+}

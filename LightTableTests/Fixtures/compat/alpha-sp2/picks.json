@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "photoshoot": "fixture-sp2",
+  "photos": {
+    "originals": {
+      "IMG_0001.CR3": {
+        "rating": 4,
+        "print": { "v": 1, "offsets": { "light.exposure": 0.25, "color.saturation": -10 } }
+      },
+      "IMG_0002.CR3": {
+        "rating": 2
+      }
+    }
+  }
+}

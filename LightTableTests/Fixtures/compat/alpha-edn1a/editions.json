@@ -1,0 +1,67 @@
+{
+  "editions" : {
+    "7d1e2f3a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b3c4d5e6f7a8b9c0d1e" : {
+      "paths" : [
+        "/Users/someone/Photoshoots/Rooftops/Finals/5DM03933.jpg",
+        "/Users/someone/Photoshoots/Rooftops Again/Finals/rooftop-01.jpg"
+      ],
+      "prints" : [
+        {
+          "channel" : "marketplace",
+          "created" : "2026-12-04T10:00:00Z",
+          "customer" : {
+            "id" : "b-1",
+            "kind" : "buyer"
+          },
+          "date" : "2026-12-04",
+          "id" : "e0000000-0000-4000-8000-000000edn101",
+          "kind" : "public",
+          "note" : "Signed COA sent",
+          "number" : 1,
+          "order" : "MK-1001",
+          "price" : "650 EUR",
+          "printSize" : "47 x 71 cm",
+          "state" : "sold"
+        },
+        {
+          "channel" : "own-shop",
+          "created" : "2026-12-05T10:00:00Z",
+          "date" : "2026-12-05",
+          "id" : "e0000000-0000-4000-8000-000000edn102",
+          "kind" : "public",
+          "number" : 2,
+          "state" : "returned",
+          "updated" : "2026-12-20T10:00:00Z",
+          "version" : {
+            "id" : "5b8e2c1a-0000-4000-8000-00000000a1c0",
+            "name" : "Agencia"
+          }
+        },
+        {
+          "created" : "2026-12-04T11:00:00Z",
+          "id" : "e0000000-0000-4000-8000-000000edn103",
+          "kind" : "ap",
+          "note" : "Keeper",
+          "number" : 1,
+          "state" : "held"
+        }
+      ]
+    },
+    "path:/Users/someone/Photoshoots/Neon/Finals/neon-04.jpg" : {
+      "paths" : [
+        "/Users/someone/Photoshoots/Neon/Finals/neon-04.jpg"
+      ],
+      "prints" : [
+        {
+          "channel" : "direct-sale",
+          "created" : "2026-12-06T10:00:00Z",
+          "id" : "e0000000-0000-4000-8000-000000edn104",
+          "kind" : "public",
+          "number" : 1,
+          "state" : "reserved"
+        }
+      ]
+    }
+  },
+  "version" : 1
+}

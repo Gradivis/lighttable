@@ -1,0 +1,60 @@
+{
+  "buyers": {
+    "pexels-site": {
+      "category": "free-site",
+      "created": "2026-12-02T09:00:00Z",
+      "name": "Pexels"
+    },
+    "plain-buyer": {
+      "created": "2026-12-02T09:05:00Z",
+      "email": "buyer@example.com",
+      "name": "Print Shop Buyer",
+      "source": "Shop"
+    },
+    "stock-agency": {
+      "category": "agency",
+      "created": "2026-12-02T09:10:00Z",
+      "name": "Stock Agency"
+    },
+    "switched-off": {
+      "category": "exclusive-agency",
+      "created": "2026-12-02T09:15:00Z",
+      "name": "Switched Off Agency",
+      "notes": "An older build turned its EX1 switch off"
+    },
+    "later-kind": {
+      "category": "museum",
+      "created": "2026-12-02T09:20:00Z",
+      "name": "Later Kind"
+    },
+    "testagency": {
+      "category": "exclusive-agency",
+      "created": "2026-12-02T09:00:00Z",
+      "exclusiveAgency": true,
+      "name": "Testagency",
+      "source": "Agency"
+    }
+  },
+  "photos": {
+    "9f2c4e1a0b7d3c5e8f6a1b2c3d4e5f60718293a4b5c6d7e8f9a0b1c2d3e4f5a6": {
+      "licences": [
+        {
+          "created": "2026-12-02T10:00:00Z",
+          "customer": {
+            "id": "pexels-site",
+            "kind": "buyer"
+          },
+          "id": "0a1b2c3d-0000-4000-8000-0000000c0001",
+          "type": "Free/CC License"
+        }
+      ],
+      "paths": [
+        "/Users/someone/Photography/Finals/Rooftops/Finals/IMG_0001.jpg"
+      ]
+    }
+  },
+  "seededAgencies": [
+    "Testagency"
+  ],
+  "version": 1
+}

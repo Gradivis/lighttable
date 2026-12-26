@@ -1,0 +1,34 @@
+{
+  "backups" : [
+    {
+      "destination" : "73d7d31e-ba06-46e0-b68f-181c39eb2934",
+      "folderCreated" : true,
+      "name" : "Backup Drive",
+      "path" : "/Volumes/Backup Drive/Fixture Studio/Night market/Originals",
+      "state" : "verified"
+    }
+  ],
+  "client" : null,
+  "content" : null,
+  "created" : "2026-11-14T10:13:20Z",
+  "finalsPath" : "/Volumes/Fixture/Finals/Night market/Finals",
+  "galleries" : [
+    {
+      "folder" : "Finals",
+      "sidecar" : "Finals/gallery.json"
+    }
+  ],
+  "id" : "6f1c2a10-0000-4000-8000-000000000051",
+  "kind" : "portfolio",
+  "name" : "Night market",
+  "notes" : "",
+  "persona" : "fixture",
+  "photoDumpPath" : "/Volumes/Backup Drive/Fixture Studio/Night market/Originals",
+  "previousOriginals" : [
+    {
+      "path" : "/Volumes/Fixture/Photo Dump/Night market",
+      "until" : "2026-11-17T13:00:00Z"
+    }
+  ],
+  "version" : 1
+}

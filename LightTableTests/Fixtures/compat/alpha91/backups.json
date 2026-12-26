@@ -1,0 +1,40 @@
+{
+  "destinations" : {
+    "backupDrive" : {
+      "files" : {
+        "2026-11-14/IMG_0001.CR2" : {
+          "reason" : null,
+          "sha256" : "1a2b3c4d5e6f1a2b3c4d5e6f1a2b3c4d5e6f1a2b3c4d5e6f1a2b3c4d5e6f1a2b",
+          "size" : 25412345,
+          "state" : "verified",
+          "verified" : "2026-11-24T10:00:00Z"
+        }
+      },
+      "path" : "/Volumes/Backup Drive/Fixture Studio/Rooftops/Originals",
+      "videos" : {
+        "files" : {
+          "BTS.mov" : {
+            "reason" : null,
+            "sha256" : "9f8e7d6c5b4a9f8e7d6c5b4a9f8e7d6c5b4a9f8e7d6c5b4a9f8e7d6c5b4a9f8e",
+            "size" : 734003200,
+            "state" : "verified",
+            "verified" : "2026-11-24T10:05:00Z",
+            "zzLater" : "kept"
+          },
+          "Reels/Reel 1.mp4" : {
+            "reason" : "a different file named Reel 1.mp4 is already there; nothing was overwritten",
+            "sha256" : "0011223344556677001122334455667700112233445566770011223344556677",
+            "size" : 52428800,
+            "state" : "failed",
+            "verified" : null
+          }
+        },
+        "path" : "/Volumes/Backup Drive/Fixture Studio/Rooftops/Videos",
+        "zzLater" : "kept"
+      }
+    }
+  },
+  "photoshoot" : "3f2a9c1e-0000-4000-8000-000000000091",
+  "updated" : "2026-11-24T10:05:00Z",
+  "version" : 1
+}

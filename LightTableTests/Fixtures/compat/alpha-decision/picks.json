@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "photoshoot": "fixture-decision",
+  "flags": {
+    "deletion": {
+      "label": "Flagged for deletion",
+      "folder": "/Volumes/Fixture/RAW Workbench",
+      "files": { "IMG_0003.CR3": { "flagged": "2026-12-10T10:00:00Z" } },
+      "updated": "2026-12-10T10:00:00Z"
+    }
+  },
+  "photos": {
+    "originals": {
+      "IMG_0001.CR3": { "rating": 3 },
+      "IMG_0002.CR3": { "rating": 5 }
+    }
+  },
+  "decisionMode": {
+    "originals": { "last": "IMG_0003.CR3", "updated": "2026-12-10T10:00:00Z", "otherTool": true },
+    "finals": { "kept": "as it is" }
+  }
+}

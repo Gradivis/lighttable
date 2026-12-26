@@ -1,0 +1,3 @@
+# The Finder folder is the source of truth
+
+LightTable keeps no proprietary library. A gallery is an ordinary Finals folder in Finder, with a human-readable `gallery.json` sidecar for settings, profiles and per-photo notes; a local SQLite index exists only for speed and can always be rebuilt from the folders. We rejected an app-owned database (simplest to build, but a lost or corrupt database would lose the catalogue and break the "no proprietary files" rule) and XMP-only storage (good for interoperability, but gallery-level data still needs its own file). The cost is that features needing cross-gallery queries must go through the index.

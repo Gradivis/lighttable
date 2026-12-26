@@ -1,0 +1,1 @@
+{"strokes":[{"basis":{"h":400,"w":600},"created":"2026-11-28T10:00:00Z","engine":"neural","feather":0.5,"id":"3f2a9c1e-5b7d-4e8a-9c10-0a1b2c3d4e5f","model":{"adapter":"coreml","id":"lama","version":"1"},"points":[[0.1,0.2],[0.3,0.4]],"rect":[10,20,100,80],"settingsHash":"abc","size":40,"under":[]}],"v":1}

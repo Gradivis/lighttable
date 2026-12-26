@@ -1,0 +1,51 @@
+{
+  "aliases" : {
+
+  },
+  "migratedFromSettings" : false,
+  "personas" : [
+    {
+      "accentHex" : "#2F8F86",
+      "businessName" : "Fixture Persona",
+      "categories" : [
+        {
+          "id" : "wedding",
+          "name" : "Wedding",
+          "subgroups" : [
+
+          ]
+        }
+      ],
+      "clientsFolder" : {
+        "iCloudPath" : "Fixture/Clients",
+        "path" : "/Users/fixture/Library/Mobile Documents/com~apple~CloudDocs/Fixture/Clients"
+      },
+      "coverFile" : "",
+      "finalsFolder" : {
+        "iCloudPath" : "Fixture/Photography",
+        "path" : "/Users/fixture/Library/Mobile Documents/com~apple~CloudDocs/Fixture/Photography"
+      },
+      "id" : "fixture",
+      "isExample" : false,
+      "logoFile" : "",
+      "name" : "Fixture Persona",
+      "photoDumpFolder" : {
+        "path" : "/Users/fixture/Pictures/RAW Workbench/Fixture"
+      },
+      "releaseFormFile" : "",
+      "server" : {
+        "devAddress" : "",
+        "devPath" : "",
+        "host" : "",
+        "keyPath" : "",
+        "livePath" : "",
+        "port" : 22,
+        "siteAddress" : "",
+        "user" : ""
+      },
+      "tagline" : ""
+    }
+  ],
+  "shortKeyChecked" : true,
+  "version" : 1
+}

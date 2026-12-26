@@ -1,0 +1,13 @@
+<x:xmpmeta xmlns:x="adobe:ns:meta/">
+ <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+  <rdf:Description rdf:about=""
+    xmlns:crs="http://ns.adobe.com/camera-raw-settings/1.0/"
+    xmlns:lc="http://ns.lightcraft.app/lc/1.0/"
+    xmlns:lt="http://ns.lighttable.app/lt/1.0/"
+    crs:Exposure2012="+0.50">
+   <lc:settings>{"light":{"exposure":0.5},"profile":{"id":"lc.color"}}</lc:settings>
+   <lt:grain>{"amount":40,"colour":20,"futureField":{"kept":true},"iso":800,"roughness":55,"seed":123456,"size":30,"tone":-10,"v":1}</lt:grain>
+   <lt:editor>lightcraft</lt:editor>
+  </rdf:Description>
+ </rdf:RDF>
+</x:xmpmeta>

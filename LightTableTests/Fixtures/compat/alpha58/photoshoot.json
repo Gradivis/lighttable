@@ -1,0 +1,26 @@
+{
+  "backups" : [
+
+  ],
+  "category" : {
+    "name" : "Nova Nights",
+    "subgroup" : "Nimbus"
+  },
+  "client" : null,
+  "content" : null,
+  "created" : "2026-11-18T10:00:00Z",
+  "finalsPath" : "/Volumes/Fixture/Finals/Neon test/Finals",
+  "galleries" : [
+    {
+      "folder" : "Finals",
+      "sidecar" : "Finals/gallery.json"
+    }
+  ],
+  "id" : "6f1c2a10-0000-4000-8000-000000000058",
+  "kind" : "press",
+  "name" : "Neon test",
+  "notes" : "",
+  "persona" : "fixture",
+  "photoDumpPath" : "/Volumes/Fixture/RAW Workbench/Neon test",
+  "version" : 1
+}

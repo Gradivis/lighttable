@@ -1,0 +1,15 @@
+module LightTableEngine {
+    header "lighttable_engine.h"
+    link "lighttable_engine"
+    link framework "Metal"
+    link framework "QuartzCore"
+    link framework "CoreGraphics"
+    link framework "CoreFoundation"
+    link framework "Foundation"
+    link framework "Security"
+    link framework "SystemConfiguration"
+    link framework "UIKit"
+    link "objc"
+    link "iconv"
+    export *
+}

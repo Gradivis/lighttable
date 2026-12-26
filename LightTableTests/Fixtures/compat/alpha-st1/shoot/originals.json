@@ -1,0 +1,18 @@
+{
+  "originals": {
+    "2026-11-21/5DM03664.CR2": {
+      "bodySerial": "012345",
+      "captured": "2026:11:21 22:03:17",
+      "name": "5DM03664.CR2",
+      "sha256": "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "zzLater": {
+        "at": "originals.0"
+      }
+    }
+  },
+  "photoshoot": "6f1c2a10-0000-4000-8000-000000000301",
+  "version": 1,
+  "zzLater": {
+    "at": "top"
+  }
+}

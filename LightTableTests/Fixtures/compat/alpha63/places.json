@@ -1,0 +1,22 @@
+{
+  "backups" : [
+    {
+      "enabled" : true,
+      "id" : "73d7d31e-ba06-46e0-b68f-181c39eb2934",
+      "name" : "Backup Drive",
+      "root" : {
+        "path" : "/Volumes/Backup Drive"
+      }
+    }
+  ],
+  "lastPersona" : {},
+  "photographyVaultLocation" : {
+    "path" : "/Volumes/Photography Vault"
+  },
+  "photographyVaultVolumeUUID" : "9E8D7C6B-5A49-4382-A1B0-C9D8E7F6A5B4",
+  "rawWorkbenchLocation" : {
+    "path" : "/Volumes/RAW Workbench"
+  },
+  "rawWorkbenchVolumeUUID" : "5A1C0E2B-6F3D-4E8A-9B7C-1D2E3F4A5B6C",
+  "version" : 1
+}

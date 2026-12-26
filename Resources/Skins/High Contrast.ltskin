@@ -1,0 +1,36 @@
+{
+  "format": "lighttable-skin",
+  "version": 1,
+  "manifest": {
+    "name": "High Contrast",
+    "author": "LightTable",
+    "version": "1.0",
+    "licence": "CC0-1.0"
+  },
+  "colours": {
+    "well": { "light": 1, "dark": 0 },
+    "card": { "light": 1, "dark": 0.07 },
+    "bar": { "light": 0.96, "dark": 0.03 },
+    "sidebar": { "light": 0.96, "dark": 0.03 },
+    "tile": { "light": 1, "dark": 0.06 },
+    "tileHover": { "light": 0.9, "dark": 0.15 },
+    "raised": { "light": 0.86, "dark": 0.2 },
+    "pressed": { "light": 0.78, "dark": 0.28 },
+    "loupe": 0,
+    "editPanel": 0.03,
+    "warning": "#FFD60A"
+  },
+  "lines": {
+    "hairlineOpacity": 0.3,
+    "barHairlineOpacity": 0.25,
+    "dividerOpacity": 0.5,
+    "panelOpacity": 0.9,
+    "subheadingOpacity": 0.8,
+    "groupHeadingOpacity": 0.95,
+    "resetOpacity": 0.8,
+    "scrollerOpacity": 0.7
+  },
+  "glitch": {
+    "ghostOpacity": 0.8
+  }
+}

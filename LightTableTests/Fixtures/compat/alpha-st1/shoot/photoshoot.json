@@ -1,0 +1,36 @@
+{
+  "backups": [
+    {
+      "destination": "photography-vault",
+      "folderCreated": true,
+      "name": "Photography Vault",
+      "path": "/Volumes/Fixture Vault/Storage test",
+      "state": "verified",
+      "zzLater": {
+        "at": "backups.0"
+      }
+    }
+  ],
+  "client": null,
+  "created": "2026-12-01T10:00:00Z",
+  "finalsPath": "/Volumes/Fixture/Finals/Storage test/Finals",
+  "galleries": [
+    {
+      "folder": "Finals",
+      "sidecar": "Finals/gallery.json",
+      "zzLater": {
+        "at": "galleries.0"
+      }
+    }
+  ],
+  "id": "6f1c2a10-0000-4000-8000-000000000301",
+  "kind": "press",
+  "name": "Storage test",
+  "notes": "",
+  "persona": "fixture",
+  "photoDumpPath": "/Volumes/Fixture/RAW Workbench/Storage test",
+  "version": 1,
+  "zzLater": {
+    "at": "top"
+  }
+}

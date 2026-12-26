@@ -1,0 +1,29 @@
+{
+  "photos": {
+    "raw:5DM03664.CR2 2026:11:21 22:03:17": {
+      "finals": {
+        "5DM03664.jpg": {
+          "description": "A neon-lit portrait",
+          "descriptionSource": "generated",
+          "keywords": [
+            "neon",
+            "portrait"
+          ],
+          "keywordsSource": "generated",
+          "model": "apple-fm-vision-1",
+          "zzLater": {
+            "at": "caption"
+          }
+        }
+      },
+      "raw": {
+        "captured": "2026:11:21 22:03:17",
+        "name": "5DM03664.CR2"
+      }
+    }
+  },
+  "version": 1,
+  "zzLater": {
+    "at": "top"
+  }
+}

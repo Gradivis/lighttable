@@ -1,0 +1,77 @@
+{
+  "addedLater": {
+    "meaning": "a field a newer LightTable writes"
+  },
+  "aliases": {},
+  "migratedFromSettings": false,
+  "personas": [
+    {
+      "accentHex": "#2F8F86",
+      "businessName": "Example Studio",
+      "coverFile": "",
+      "id": "studio",
+      "isExample": true,
+      "logoFile": "",
+      "name": "Studio",
+      "releaseFormFile": "",
+      "server": {
+        "devAddress": "",
+        "devPath": "",
+        "host": "",
+        "keyPath": "",
+        "livePath": "",
+        "port": 22,
+        "siteAddress": "gallery.example.com",
+        "user": ""
+      },
+      "tagline": "Weddings and press, made up for trying things"
+    },
+    {
+      "accentHex": "#8A6FB0",
+      "businessName": "Example Portfolio",
+      "coverFile": "",
+      "id": "portfolio",
+      "isExample": true,
+      "logoFile": "",
+      "name": "Portfolio",
+      "releaseFormFile": "",
+      "server": {
+        "devAddress": "",
+        "devPath": "",
+        "host": "",
+        "keyPath": "",
+        "livePath": "",
+        "port": 22,
+        "siteAddress": "portfolio.example.org",
+        "user": ""
+      },
+      "tagline": "Personal work"
+    },
+    {
+      "accentHex": "#2F8F86",
+      "businessName": "Fixture Persona",
+      "coverFile": "",
+      "finalsFolder": {
+        "path": "/Volumes/Fixture/Finals"
+      },
+      "id": "fixture",
+      "isExample": false,
+      "logoFile": "",
+      "name": "Fixture Persona",
+      "releaseFormFile": "",
+      "server": {
+        "devAddress": "",
+        "devPath": "",
+        "host": "",
+        "keyPath": "",
+        "livePath": "",
+        "port": 22,
+        "siteAddress": "",
+        "user": ""
+      },
+      "tagline": ""
+    }
+  ],
+  "shortKeyChecked": true,
+  "version": 99
+}

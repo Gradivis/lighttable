@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "zzLater": {"at": "top"},
+  "image": {"key": "9f2c4be1d0a3", "paths": ["2026-11-21/5DM03933.CR2"], "zzLater": {"at": "image"}},
+  "versionID": "main",
+  "sidecar": {"sha256": "5d41402abc4b2a76b9719d911017c592", "lightTable": "7d793037a0760186574b0282f2f435e7", "zzLater": {"at": "sidecar"}},
+  "current": 2,
+  "steps": [
+    {"id": "0b3d1e4c-0000-4000-8000-000000000000", "kind": "original", "label": "Original", "at": "2026-12-03T21:00:00Z",
+     "document": "{\"light\":{\"exposure\":0},\"profile\":{\"id\":\"lc.color\"}}",
+     "controls": {"base": {}, "overrides": {}, "baseProfile": "lc.color", "zzLater": {"at": "controls"}},
+     "neural": [], "superDenoise": {"on": false, "amount": 30, "zzLater": {"at": "superDenoise"}}, "zzLater": {"at": "step0"}},
+    {"id": "0b3d1e4c-0000-4000-8000-000000000001", "kind": "before", "label": "Before history", "at": "2026-12-03T21:00:00Z",
+     "document": "{\"light\":{\"exposure\":1.5},\"profile\":{\"id\":\"lc.color\"}}",
+     "controls": {"base": {"light.exposure": 1.5}, "overrides": {}, "baseProfile": "lc.color"},
+     "neural": [{"id": "5f0e0a8e-1111-4111-8111-111111111111", "points": [[0.1, 0.2], [0.3, 0.4]], "size": 0.02, "feather": 0.5, "engine": "neural",
+                 "model": {"id": "lama", "version": "1", "adapter": "coreml", "zzLater": {"at": "model"}},
+                 "basis": {"w": 6000, "h": 4000, "zzLater": {"at": "basis"}}, "rect": [1, 2, 3, 4], "settingsHash": "abc", "under": [],
+                 "created": "2026-12-01T10:00:00Z", "zzLater": {"at": "stroke"}}],
+     "superDenoise": {"on": true, "amount": 40}},
+    {"id": "0b3d1e4c-0000-4000-8000-000000000002", "kind": "reset", "label": "Reset to Original", "at": "2026-12-03T21:05:00Z",
+     "document": "{\"light\":{\"exposure\":0},\"profile\":{\"id\":\"lc.color\"}}",
+     "controls": {"base": {}, "overrides": {"light.exposure": 0.25}, "baseProfile": "lc.color", "profileEdit": "lc.vivid"},
+     "neural": [], "superDenoise": {"on": false, "amount": 30}},
+    {"id": "0b3d1e4c-0000-4000-8000-000000000003", "kind": "laterKind", "label": "A step a newer LightTable made", "at": "2026-12-03T21:06:00Z",
+     "controls": {"base": {}, "overrides": {}, "baseProfile": "lc.color"}}
+  ]
+}

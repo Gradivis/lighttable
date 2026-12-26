@@ -1,0 +1,64 @@
+{
+  "client" : {
+    "email" : "anna@example.com",
+    "id" : "anna-ferreira",
+    "name" : "Anna Ferreira"
+  },
+  "consent" : false,
+  "contract_version" : 1,
+  "created" : "2026-11-29T09:00:00Z",
+  "downloads" : {
+    "full" : false,
+    "master" : "none",
+    "web" : true
+  },
+  "id" : "6c1b2a3d-4e5f-4a6b-8c7d-9e0f1a2b3c4d",
+  "master" : {
+    "enabled" : true,
+    "open" : false
+  },
+  "name" : "Night market",
+  "persona" : "fixture",
+  "photos" : {
+    "IMG_0001.jpg" : {
+      "content" : "sexual",
+      "flags" : [
+        "nudity",
+        "sexual"
+      ],
+      "rating" : 4
+    },
+    "IMG_0002.jpg" : {
+      "content" : "explicit",
+      "flags" : [
+        "explicit",
+        "later-flag"
+      ]
+    }
+  },
+  "profiles" : [
+    {
+      "downloads" : {
+        "full" : false,
+        "web" : true
+      },
+      "email" : "anna@example.com",
+      "id" : "p1",
+      "name" : "Anna"
+    }
+  ],
+  "proof_code" : "FINALS",
+  "publish" : {
+    "state" : "draft"
+  },
+  "release" : {
+    "required" : false
+  },
+  "slug" : "finals",
+  "tags" : [
+    "neon",
+    "night"
+  ],
+  "type" : "portfolio",
+  "updated" : "2026-11-29T09:00:00Z"
+}

@@ -1,0 +1,16 @@
+{
+  "photoshoot" : "0a0b0c0d-0000-4000-8000-000000000032",
+  "stages" : {
+    "editing" : {
+      "files" : {
+        "IMG_0142.CR3" : {
+          "selected" : "2026-11-15T12:00:00Z"
+        }
+      },
+      "folder" : "/Users/fixture/Photo Dump/2026-11-14 Harbour",
+      "label" : "Selected for editing",
+      "updated" : "2026-11-15T12:00:00Z"
+    }
+  },
+  "version" : 1
+}

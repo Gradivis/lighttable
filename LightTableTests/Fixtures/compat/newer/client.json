@@ -1,0 +1,13 @@
+{
+  "addedLater": {
+    "meaning": "a field a newer LightTable writes"
+  },
+  "created": "2026-06-09T10:13:20Z",
+  "email": "anna@example.com",
+  "id": "anna-ferreira",
+  "name": "Anna Ferreira",
+  "notes": "Fixture client",
+  "persona": "fixture",
+  "phone": "+351 000 000 000",
+  "version": 99
+}

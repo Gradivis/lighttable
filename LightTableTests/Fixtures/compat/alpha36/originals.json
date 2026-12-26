@@ -1,0 +1,20 @@
+{
+  "originals" : {
+    "2026-11-14/IMG_0001.JPG" : {
+      "bodySerial" : "032024001234",
+      "captured" : "2026-11-14T10:00:00.42",
+      "fileNumber" : 1,
+      "imageUniqueID" : null,
+      "ingested" : "2026-11-15T15:00:00Z",
+      "mtime" : "2026-11-14T10:00:01Z",
+      "name" : "IMG_0001.JPG",
+      "sha256" : "cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "shutterCount" : null,
+      "size" : 25412345,
+      "source" : "EOS_DIGITAL",
+      "stem" : "IMG_0001"
+    }
+  },
+  "photoshoot" : "0a0b0c0d-0000-4000-8000-000000000032",
+  "version" : 1
+}

@@ -1,0 +1,15 @@
+{
+  "files": [
+    {
+      "id": "6f1c2a10-0000-4000-8000-000000000301",
+      "kind": "photoshoot",
+      "path": "Photography/IL/Storage test/picks.json",
+      "sha256": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+      "shootID": "6f1c2a10-0000-4000-8000-000000000301",
+      "size": 512
+    }
+  ],
+  "generation": 1,
+  "version": 1,
+  "written": "2026-12-03T10:00:00Z"
+}

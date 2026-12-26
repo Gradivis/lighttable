@@ -1,0 +1,27 @@
+{
+  "format" : "lightcraft.preset",
+  "presets" : [
+    {
+      "builtin" : false,
+      "favorite" : false,
+      "group" : "Film",
+      "id" : "grainy-800-a1b2c3d4",
+      "ltGrain" : {
+        "amount" : 40,
+        "colour" : 20,
+        "iso" : 800,
+        "roughness" : 55,
+        "size" : 30,
+        "tone" : -10,
+        "v" : 1
+      },
+      "name" : "Grainy 800",
+      "settings" : {
+        "light" : {
+          "exposure" : 0.3
+        }
+      }
+    }
+  ],
+  "version" : 1
+}

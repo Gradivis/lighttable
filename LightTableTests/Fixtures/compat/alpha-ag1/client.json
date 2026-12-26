@@ -1,0 +1,11 @@
+{
+  "category": "agency",
+  "created": "2026-06-09T10:13:20Z",
+  "email": "desk@example.com",
+  "id": "agencia-images",
+  "name": "Agencia Images",
+  "notes": "Fixture client, an agency with a folder and the royalty-free rule",
+  "persona": "fixture",
+  "rfExcludesFreeSites": true,
+  "version": 1
+}

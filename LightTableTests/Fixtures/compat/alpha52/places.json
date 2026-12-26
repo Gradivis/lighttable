@@ -1,0 +1,17 @@
+{
+  "backups" : [
+    {
+      "enabled" : true,
+      "id" : "73d7d31e-ba06-46e0-b68f-181c39eb2934",
+      "name" : "Backup Drive",
+      "root" : {
+        "path" : "/Volumes/Backup Drive"
+      }
+    }
+  ],
+  "lastPersona" : {},
+  "rawWorkbenchLocation" : {
+    "path" : "/Users/fixture/Pictures/RAW Workbench"
+  },
+  "version" : 1
+}

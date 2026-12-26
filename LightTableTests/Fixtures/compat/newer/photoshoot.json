@@ -1,0 +1,34 @@
+{
+  "addedLater": {
+    "meaning": "a field a newer LightTable writes"
+  },
+  "backups": [
+    {
+      "destination": "nas",
+      "folderCreated": true,
+      "name": "NAS",
+      "path": "/Volumes/NAS/Originals",
+      "state": "verified"
+    }
+  ],
+  "client": "anna-ferreira",
+  "content": null,
+  "created": "2026-06-09T10:13:20Z",
+  "finalsPath": "/Volumes/Fixture/Finals/Night market/Finals",
+  "galleries": [
+    {
+      "folder": "Finals",
+      "sidecar": "Finals/gallery.json"
+    }
+  ],
+  "id": "6f1c2a10-0000-4000-8000-000000000046",
+  "kind": "portfolio",
+  "lightroom": {
+    "catalog": "/Volumes/Fixture/Lightroom/Night.lrcat"
+  },
+  "name": "Night market",
+  "notes": "",
+  "persona": "fixture",
+  "photoDumpPath": "/Volumes/Fixture/Photo Dump/Night market",
+  "version": 99
+}

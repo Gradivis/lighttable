@@ -1,0 +1,22 @@
+{
+  "category": "agency",
+  "created": "2026-12-04T09:00:00Z",
+  "exportTarget": {
+    "bitDepth": 8,
+    "blocks": true,
+    "colourSpace": "srgb",
+    "confirmed": true,
+    "credit": true,
+    "format": "jpeg",
+    "laterRule": "kept by every rewrite",
+    "minLongSide": 5432,
+    "quality": 98
+  },
+  "fromBuyer": "agencia",
+  "id": "agencia",
+  "name": "Agencia",
+  "notes": "Fixture client made from the seeded Agencia buyer, with its export preset",
+  "persona": "fixture",
+  "rfExcludesFreeSites": true,
+  "version": 1
+}

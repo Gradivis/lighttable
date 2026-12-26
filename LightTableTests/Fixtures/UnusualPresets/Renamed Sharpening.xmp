@@ -1,0 +1,26 @@
+<x:xmpmeta xmlns:x="adobe:ns:meta/" x:xmptk="LightTable test fixture">
+ <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+  <rdf:Description rdf:about=""
+    xmlns:crs="http://ns.adobe.com/camera-raw-settings/1.0/"
+   crs:Version="17.2" crs:ProcessVersion="15.4"
+   crs:WhiteBalance="Custom"
+   crs:IncrementalTemperature="-6" crs:IncrementalTint="+2"
+   crs:Exposure2012="+0.10" crs:Contrast2012="+8"
+   crs:SplitToningShadowHue="30" crs:SplitToningShadowSaturation="4" crs:SplitToningHighlightHue="200" crs:SplitToningHighlightSaturation="2" crs:SplitToningBalance="0"
+   crs:ColorGradeShadowHue="30" crs:ColorGradeShadowSat="4" crs:ColorGradeHighlightHue="200" crs:ColorGradeHighlightSat="2"
+   crs:Sharpness="44" crs:SharpeningRadius="1.4" crs:SharpeningDetail="33" crs:SharpeningMasking="12"
+   crs:ToneCurveName2012="Custom" crs:CameraProfile="Embedded" crs:HasSettings="True">
+   <crs:ToneCurvePV2012>
+    <rdf:Seq>
+     <rdf:li>0, 0</rdf:li>
+     <rdf:li>50, 44</rdf:li>
+     <rdf:li>120, 126</rdf:li>
+     <rdf:li>200, 206</rdf:li>
+     <rdf:li>255, 252</rdf:li>
+    </rdf:Seq>
+   </crs:ToneCurvePV2012>
+   <crs:Name><rdf:Alt><rdf:li xml:lang="x-default">01 - Renamed Sharpening</rdf:li></rdf:Alt></crs:Name>
+   <crs:Group><rdf:Alt><rdf:li xml:lang="x-default">Unusual</rdf:li></rdf:Alt></crs:Group>
+  </rdf:Description>
+ </rdf:RDF>
+</x:xmpmeta>

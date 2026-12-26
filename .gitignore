@@ -1,0 +1,21 @@
+.DS_Store
+*.xcuserstate
+xcuserdata/
+DerivedData/
+build/
+.build/
+# The engine's Rust build output, if CARGO_TARGET_DIR was not pointed outside the repo (scripts/build-engine.sh does).
+engine/target/
+# The neural heal model stays out of git (scripts/copy-model.sh copies it in from Application Support).
+*.mlpackage/
+*.mlmodelc/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+.env
+.env.*
+
+# Example galleries hold copies of real photos on the developer Mac (scripts/example-photos.sh); never commit them
+# or any screenshot that shows them.
+docs/screenshots/local/
+Examples/

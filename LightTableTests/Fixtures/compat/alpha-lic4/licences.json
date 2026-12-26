@@ -1,0 +1,46 @@
+{
+  "photos" : {
+    "9f2c4e1a0b7d3c5e8f6a1b2c3d4e5f60718293a4b5c6d7e8f9a0b1c2d3e4f5a6" : {
+      "licences" : [
+        {
+          "created" : "2026-12-03T09:10:00Z",
+          "customer" : {
+            "id" : "acme-studio",
+            "kind" : "client"
+          },
+          "id" : "0a1b2c3d-0000-4000-8000-000000000141",
+          "publishedWhere" : [
+            {
+              "channel" : "Instagram",
+              "id" : "p-1",
+              "url" : "https://example.com/post/1"
+            },
+            {
+              "channel" : "Export",
+              "date" : "2026-12-03",
+              "id" : "d-1",
+              "kind" : "delivery",
+              "url" : "/Users/someone/Exports/IMG_0001.jpg"
+            },
+            {
+              "channel" : "Gallery Rooftops",
+              "date" : "2026-12-04",
+              "id" : "d-2",
+              "kind" : "delivery",
+              "url" : "https://gallery.example.com/rooftops/"
+            }
+          ],
+          "release" : {
+            "file" : "documents/Model release.pdf",
+            "link" : "signed on paper"
+          },
+          "type" : "Commercial"
+        }
+      ],
+      "paths" : [
+        "/Users/someone/Photography/Finals/Rooftops/Finals/IMG_0001.jpg"
+      ]
+    }
+  },
+  "version" : 1
+}

@@ -1,0 +1,10 @@
+{
+  "email": "client@example.invalid",
+  "id": "client-fixture-st1",
+  "name": "Fixture Client",
+  "notes": "",
+  "version": 1,
+  "zzLater": {
+    "at": "top"
+  }
+}

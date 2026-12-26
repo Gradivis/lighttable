@@ -1,0 +1,21 @@
+{
+  "card": "EOS_DIGITAL",
+  "files": {
+    "DCIM/100CANON/IMG_0142.CR3": {
+      "card": "EOS_DIGITAL",
+      "mtime": 1781347000.25,
+      "size": 25438112,
+      "state": "verified",
+      "target": "2026-11-14/IMG_0142.CR3"
+    },
+    "DCIM/100CANON/IMG_0143.CR3": {
+      "card": "EOS_DIGITAL",
+      "mtime": 1781347001,
+      "size": 25438999,
+      "state": "copying"
+    }
+  },
+  "photoshoot": "6f1c2a10-0000-4000-8000-000000000050",
+  "source": "/Volumes/EOS_DIGITAL",
+  "status": "stopped"
+}

@@ -1,0 +1,16 @@
+{
+  "photoshoots" : [
+    {
+      "archived" : "2027-03-01T10:00:00Z",
+      "folder" : "/Users/someone/Photography/Portfolio/Rooftops",
+      "hiddenUntil" : "2027-06-01",
+      "id" : "1f4e8a20-3c55-4b1d-8e0f-2a7b6c9d0e31",
+      "name" : "Rooftops",
+      "online" : {
+        "archived" : true,
+        "takenDown" : "2027-03-01T10:05:00Z"
+      }
+    }
+  ],
+  "version" : 2
+}

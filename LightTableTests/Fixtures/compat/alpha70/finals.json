@@ -1,0 +1,37 @@
+{
+  "finals" : {
+    "IMG_0001.jpg" : {
+      "edits" : "lightcraft",
+      "engine" : "lightcraft-cli",
+      "engineVersion" : "0.21.1",
+      "exported" : "2026-11-19T10:13:20Z",
+      "finalModified" : 1781000200.25,
+      "finalSize" : 9000000,
+      "original" : "2026-06-25/IMG_0001.CR2",
+      "originalModified" : 1781000000.1229999,
+      "originalSize" : 25000000,
+      "process" : 8,
+      "settingsHash" : "3f9a0c21b7d4",
+      "sidecar" : "2026-06-25/IMG_0001.xmp",
+      "sidecarModified" : 1781000100.5,
+      "sidecarSize" : 2048,
+      "source" : "lighttable"
+    },
+    "IMG_0002.jpg" : {
+      "edits" : "none",
+      "engine" : "lightcraft-cli",
+      "exported" : "2026-11-19T10:14:00Z",
+      "finalModified" : 1781000300.5,
+      "finalSize" : 8000000,
+      "original" : "2026-06-25/IMG_0002.CR2",
+      "originalModified" : 1781000010.25,
+      "originalSize" : 24000000,
+      "sidecar" : null,
+      "sidecarModified" : null,
+      "sidecarSize" : null,
+      "source" : "lighttable"
+    }
+  },
+  "photoshoot" : "6f1c2a10-0000-4000-8000-000000000070",
+  "version" : 1
+}

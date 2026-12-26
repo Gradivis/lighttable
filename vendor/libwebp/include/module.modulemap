@@ -1,0 +1,6 @@
+module CWebP [system] {
+    header "webp/encode.h"
+    link "webp"
+    link "sharpyuv"
+    export *
+}

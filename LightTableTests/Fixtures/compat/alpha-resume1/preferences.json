@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "resumePlace": {
+    "version": 1,
+    "screen": "photoshoot",
+    "persona": "fx",
+    "photoshoot": "id-Lisbon",
+    "tab": "Photos",
+    "side": "finals",
+    "finalsV1": true,
+    "loupe": true,
+    "photo": "Day 1/Lisbon 7.jpg",
+    "top": "Day 1/Lisbon 4.jpg",
+    "topIndex": 3,
+    "filter": "picked",
+    "minRating": 3,
+    "ratingMatch": "exactly",
+    "content": "nudity",
+    "sort": "appleScore",
+    "futureResumeKey": "kept"
+  }
+}

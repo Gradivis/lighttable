@@ -1,0 +1,17 @@
+{
+  "documents": [
+    {
+      "id": "doc-1",
+      "name": "release.pdf",
+      "status": "signed",
+      "type": "release",
+      "zzLater": {
+        "at": "documents.0"
+      }
+    }
+  ],
+  "version": 1,
+  "zzLater": {
+    "at": "top"
+  }
+}

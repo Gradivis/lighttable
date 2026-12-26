@@ -1,0 +1,22 @@
+{
+  "backups" : [
+
+  ],
+  "client" : null,
+  "content" : null,
+  "created" : "2026-11-15T18:00:00Z",
+  "finalsPath" : "/Users/fixture/Photography/2025 Lisbon walk",
+  "galleries" : [
+    {
+      "folder" : ".",
+      "sidecar" : "gallery.json"
+    }
+  ],
+  "id" : "0a0b0c0d-0000-4000-8000-000000000040",
+  "kind" : "portfolio",
+  "name" : "Lisbon walk",
+  "notes" : "",
+  "persona" : "fixture",
+  "photoDumpPath" : "/Volumes/Archive/Photography/2025 Lisbon walk/RAW",
+  "version" : 1
+}

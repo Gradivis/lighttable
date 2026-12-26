@@ -1,0 +1,54 @@
+{
+  "addedLater": {
+    "meaning": "a field a newer LightTable writes"
+  },
+  "client": {
+    "email": "anna@example.com",
+    "id": "anna-ferreira",
+    "name": "Anna Ferreira"
+  },
+  "consent": false,
+  "contract_version": 2,
+  "created": "2026-11-16T09:37:33Z",
+  "downloads": {
+    "full": false,
+    "master": "none",
+    "web": true
+  },
+  "master": {
+    "enabled": true,
+    "open": false
+  },
+  "name": "Night market",
+  "persona": "fixture",
+  "photos": {
+    "IMG_0001.jpg": {
+      "rating": 4
+    }
+  },
+  "profiles": [
+    {
+      "downloads": {
+        "full": false,
+        "web": true
+      },
+      "email": "anna@example.com",
+      "id": "p1",
+      "name": "Anna"
+    }
+  ],
+  "proof_code": "FINALS",
+  "publish": {
+    "state": "draft"
+  },
+  "release": {
+    "required": false
+  },
+  "slug": "finals",
+  "tags": [
+    "neon",
+    "night"
+  ],
+  "type": "portfolio",
+  "updated": "2026-11-16T09:37:33Z"
+}

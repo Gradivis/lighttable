@@ -1,0 +1,41 @@
+{
+  "flags" : {
+    "deletion" : {
+      "files" : {
+        "2026-06-25/IMG_0003.JPG" : {
+          "flagged" : "2026-06-09T10:13:20Z"
+        }
+      },
+      "folder" : "/Volumes/Fixture/Photo Dump/Night market",
+      "label" : "Flagged for deletion",
+      "updated" : "2026-06-09T10:13:20Z"
+    }
+  },
+  "photoshoot" : "6f1c2a10-0000-4000-8000-000000000046",
+  "stages" : {
+    "editing" : {
+      "files" : {
+        "2026-06-25/IMG_0001.CR2" : {
+          "selected" : "2026-06-09T10:13:20Z"
+        },
+        "2026-06-25/IMG_0002.JPG" : {
+          "selected" : "2026-06-09T10:13:20Z"
+        }
+      },
+      "folder" : "/Volumes/Fixture/Photo Dump/Night market",
+      "label" : "Selected for editing",
+      "updated" : "2026-06-09T10:13:20Z"
+    },
+    "finals" : {
+      "files" : {
+        "IMG_0001.jpg" : {
+          "selected" : "2026-06-09T10:13:20Z"
+        }
+      },
+      "folder" : "/Volumes/Fixture/Finals/Night market/Finals",
+      "label" : "Selected as final",
+      "updated" : "2026-06-09T10:13:20Z"
+    }
+  },
+  "version" : 1
+}

@@ -1,0 +1,26 @@
+{
+  "destinations" : {
+    "backupDrive" : {
+      "files" : {
+        "2026-11-14/IMG_0001.CR2" : {
+          "reason" : null,
+          "sha256" : "9ec99594af9381addc7c2db453a7e2f244aee1d1bdb79c86e1f495b10b40b9d6",
+          "size" : 300001,
+          "state" : "verified",
+          "verified" : "2026-11-17T12:00:00Z"
+        },
+        "2026-11-14/IMG_0002.CR2" : {
+          "reason" : "the copy couldn't be written (No space left on device)",
+          "sha256" : "f158fdfe4bcbedfcdecfbd65d833bcaa0fcbf54a99725cbc9ba794f0afab0e96",
+          "size" : 300002,
+          "state" : "failed",
+          "verified" : null
+        }
+      },
+      "name" : "Backup Drive",
+      "path" : "/Volumes/Backup Drive/Fixture Studio/Night market/Originals"
+    }
+  },
+  "photoshoot" : "6f1c2a10-0000-4000-8000-000000000051",
+  "updated" : "2026-11-17T12:00:01Z"
+}

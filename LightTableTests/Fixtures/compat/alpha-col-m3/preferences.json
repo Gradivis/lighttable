@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "collageTray": {
+    "version": 1,
+    "futureTrayKey": "kept",
+    "items": [
+      { "photoshoot": "id-Lisbon", "final": "Lisbon 1.jpg", "addedBy": "a newer LightTable" },
+      { "photoshoot": "id-Porto", "final": "Sub/Porto 2.jpg" },
+      { "photoshoot": "id-Lisbon", "final": "Lisbon 1.jpg" },
+      { "photoshoot": 7, "final": "not a source" }
+    ]
+  }
+}

@@ -1,0 +1,118 @@
+# LightTable's C ABI over the LightCraft engine (S3b).
+# Its own workspace: LightCraft's workspace lints and xtask rules do not apply. LightCraft is pinned to v0.23.0 and patched
+# from the public forks at the end of this file; its source is never copied here. Cargo.lock was seeded from upstream's at that tag.
+[package]
+name = "lighttable-engine"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.95"
+license-file = "../LICENSE"
+publish = false
+
+[workspace]
+
+[lib]
+crate-type = ["staticlib"]
+
+[dependencies]
+# `denoise`: the engine's pure-Rust model runtime, for AI Defringe with a model the user put in LightTable's own folder
+# (DF1). Without it the engine can't run a defringe model at all.
+lightcraft-engine = { git = "https://github.com/storytold/lightcraft", rev = "4ddea79fae78d10b3d2b86ac108a26fa9ed01581", features = ["denoise"] }
+# The same pinned crate the engine reads XMP with, so "does this file name a look" is read the engine's way.
+lightcraft-meta = { git = "https://github.com/storytold/lightcraft", rev = "4ddea79fae78d10b3d2b86ac108a26fa9ed01581" }
+serde_json = "1"
+# `renamex_np` with RENAME_EXCL for the export's no-replace publish (already in the lock, through the engine).
+libc = "0.2"
+# Q1c: 8-bit JPEG exports are encoded here, dithered in YCbCr, at 4:4:4. Already in the lock
+# (through craft-image-codecs); pinned to that version.
+jpeg-encoder = "=0.6.1"
+# Only its ICC profile writer, for the JPEG above (no features: the engine's own choice of codecs is unchanged).
+lightcraft-codecs = { git = "https://github.com/storytold/lightcraft", rev = "4ddea79fae78d10b3d2b86ac108a26fa9ed01581", default-features = false }
+# Q1c: a held 16-bit TIFF (Neural Denoise mixed in, heals drawn) is read back to be encoded as the JPEG. Already in
+# the lock, through the engine's codecs.
+tiff = "0.11"
+
+# LL-a: Lighten and Average stacks read each RAW as a merge frame (scene-linear camera RGB)
+# and write the result as the engine's linear DNG. Already in the lock, through the engine.
+lightcraft-merge = { git = "https://github.com/storytold/lightcraft", rev = "4ddea79fae78d10b3d2b86ac108a26fa9ed01581" }
+# LL-a: to read the colour tags of the engine's own DNG of the first source (`colourFrom`).
+lightcraft-raw = { git = "https://github.com/storytold/lightcraft", rev = "4ddea79fae78d10b3d2b86ac108a26fa9ed01581", default-features = false }
+
+# LT-PNG-DITHER: `Rgba8`, the picture the engine's encoder takes, for a PNG rounded here (`export::png8`); also TONE1's
+# `Rgb32f` in `tone1_tests` (upstream #1371). Already in the lock, through the engine.
+lightcraft-raster = { git = "https://github.com/storytold/lightcraft", rev = "4ddea79fae78d10b3d2b86ac108a26fa9ed01581" }
+
+[dev-dependencies]
+# To read exported PNGs back in the tests (already in the lock, through the engine's codecs).
+png = "0.18"
+# Q1: to read exported JPEGs back in the dither test (already in the lock, through the engine's codecs).
+zune-jpeg = "0.5"
+# DF1: the engine's own synthetic defringe network (`synthetic::defringe_onnx`), as the tests' model file.
+lightcraft-denoise = { git = "https://github.com/storytold/lightcraft", rev = "4ddea79fae78d10b3d2b86ac108a26fa9ed01581" }
+
+# LightTable builds LightCraft from a public fork, Gradivis/lightcraft, which is upstream v0.23.0 (4ddea79f) plus:
+#   - two open upstream pull requests for Lens Blur: https://github.com/storytold/lightcraft/pull/5150 (stored depth map)
+#     and https://github.com/storytold/lightcraft/pull/5152 (bokeh shapes);
+#   - tone and colour changes in the area of upstream issues #1371, #3992, #5368 and #5370 (TONE1, GAM1, BASE1, HL1, BASE2);
+#   - render processes of LightTable's own, numbered above upstream's (DET1 sharpening, TONE2 Highlights, CP2 camera
+#     colour, NDCOL the look carried by a DNG made from a raw, RIM1 the colour of clipped highlights, SEP1 and the highlight choice).
+# What each one does and when it can go: docs/UPSTREAM.md. All the crates move together, on one rev.
+[patch."https://github.com/storytold/lightcraft"]
+lightcraft-engine = { git = "https://github.com/Gradivis/lightcraft", rev = "8b4e782c120a6c61f0e4e5c26a4dd6c70a15c3ad" }
+lightcraft-meta = { git = "https://github.com/Gradivis/lightcraft", rev = "8b4e782c120a6c61f0e4e5c26a4dd6c70a15c3ad" }
+lightcraft-codecs = { git = "https://github.com/Gradivis/lightcraft", rev = "8b4e782c120a6c61f0e4e5c26a4dd6c70a15c3ad" }
+lightcraft-raw = { git = "https://github.com/Gradivis/lightcraft", rev = "8b4e782c120a6c61f0e4e5c26a4dd6c70a15c3ad" }
+lightcraft-denoise = { git = "https://github.com/Gradivis/lightcraft", rev = "8b4e782c120a6c61f0e4e5c26a4dd6c70a15c3ad" }
+lightcraft-raster = { git = "https://github.com/Gradivis/lightcraft", rev = "8b4e782c120a6c61f0e4e5c26a4dd6c70a15c3ad" }
+lightcraft-merge = { git = "https://github.com/Gradivis/lightcraft", rev = "8b4e782c120a6c61f0e4e5c26a4dd6c70a15c3ad" }
+
+# craft-libs, from the public fork Gradivis/craft-libs: upstream plus one commit for upstream issue #1371 (TONE1, Whites on
+# a camera curve) and one for RIM1 (clipped highlights keep their own colour). Every crate is taken from the same rev, so none is built twice.
+[patch."https://github.com/storytold/craft-libs"]
+craft-cms = { git = "https://github.com/Gradivis/craft-libs", rev = "c3556465578ea909cbe1a8484215dbfb88d42ff1" }
+craft-codepage = { git = "https://github.com/Gradivis/craft-libs", rev = "c3556465578ea909cbe1a8484215dbfb88d42ff1" }
+craft-color = { git = "https://github.com/Gradivis/craft-libs", rev = "c3556465578ea909cbe1a8484215dbfb88d42ff1" }
+craft-color-transform = { git = "https://github.com/Gradivis/craft-libs", rev = "c3556465578ea909cbe1a8484215dbfb88d42ff1" }
+craft-crw = { git = "https://github.com/Gradivis/craft-libs", rev = "c3556465578ea909cbe1a8484215dbfb88d42ff1" }
+craft-dds = { git = "https://github.com/Gradivis/craft-libs", rev = "c3556465578ea909cbe1a8484215dbfb88d42ff1" }
+craft-develop = { git = "https://github.com/Gradivis/craft-libs", rev = "c3556465578ea909cbe1a8484215dbfb88d42ff1" }
+craft-develop-model = { git = "https://github.com/Gradivis/craft-libs", rev = "c3556465578ea909cbe1a8484215dbfb88d42ff1" }
+craft-docpath = { git = "https://github.com/Gradivis/craft-libs", rev = "c3556465578ea909cbe1a8484215dbfb88d42ff1" }
+craft-gainmap = { git = "https://github.com/Gradivis/craft-libs", rev = "c3556465578ea909cbe1a8484215dbfb88d42ff1" }
+craft-geom = { git = "https://github.com/Gradivis/craft-libs", rev = "c3556465578ea909cbe1a8484215dbfb88d42ff1" }
+craft-gif = { git = "https://github.com/Gradivis/craft-libs", rev = "c3556465578ea909cbe1a8484215dbfb88d42ff1" }
+craft-heif = { git = "https://github.com/Gradivis/craft-libs", rev = "c3556465578ea909cbe1a8484215dbfb88d42ff1" }
+craft-http-url = { git = "https://github.com/Gradivis/craft-libs", rev = "c3556465578ea909cbe1a8484215dbfb88d42ff1" }
+craft-image-codecs = { git = "https://github.com/Gradivis/craft-libs", rev = "c3556465578ea909cbe1a8484215dbfb88d42ff1" }
+craft-jpeg = { git = "https://github.com/Gradivis/craft-libs", rev = "c3556465578ea909cbe1a8484215dbfb88d42ff1" }
+craft-jxl = { git = "https://github.com/Gradivis/craft-libs", rev = "c3556465578ea909cbe1a8484215dbfb88d42ff1" }
+craft-media = { git = "https://github.com/Gradivis/craft-libs", rev = "c3556465578ea909cbe1a8484215dbfb88d42ff1" }
+craft-metadata = { git = "https://github.com/Gradivis/craft-libs", rev = "c3556465578ea909cbe1a8484215dbfb88d42ff1" }
+craft-mime = { git = "https://github.com/Gradivis/craft-libs", rev = "c3556465578ea909cbe1a8484215dbfb88d42ff1" }
+craft-pdf = { git = "https://github.com/Gradivis/craft-libs", rev = "c3556465578ea909cbe1a8484215dbfb88d42ff1" }
+craft-plist = { git = "https://github.com/Gradivis/craft-libs", rev = "c3556465578ea909cbe1a8484215dbfb88d42ff1" }
+craft-psd = { git = "https://github.com/Gradivis/craft-libs", rev = "c3556465578ea909cbe1a8484215dbfb88d42ff1" }
+craft-raw = { git = "https://github.com/Gradivis/craft-libs", rev = "c3556465578ea909cbe1a8484215dbfb88d42ff1" }
+craft-sniff = { git = "https://github.com/Gradivis/craft-libs", rev = "c3556465578ea909cbe1a8484215dbfb88d42ff1" }
+craft-sqlite = { git = "https://github.com/Gradivis/craft-libs", rev = "c3556465578ea909cbe1a8484215dbfb88d42ff1" }
+craft-tiff = { git = "https://github.com/Gradivis/craft-libs", rev = "c3556465578ea909cbe1a8484215dbfb88d42ff1" }
+craft-video = { git = "https://github.com/Gradivis/craft-libs", rev = "c3556465578ea909cbe1a8484215dbfb88d42ff1" }
+craft-xml = { git = "https://github.com/Gradivis/craft-libs", rev = "c3556465578ea909cbe1a8484215dbfb88d42ff1" }
+craft-zip = { git = "https://github.com/Gradivis/craft-libs", rev = "c3556465578ea909cbe1a8484215dbfb88d42ff1" }
+
+[profile.release]
+debug = "line-tables-only"
+# The engine catches panics inside commands, and every entry point here catches the rest: unwinding must stay on.
+panic = "unwind"
+
+# iOS xcframework only (scripts/build-engine-xcframework.sh); the Mac build keeps `release`.
+[profile.ios-release]
+inherits = "release"
+lto = "fat"
+codegen-units = 1
+debug = false
+strip = true
+panic = "unwind"
+
+[profile.dev]
+panic = "unwind"

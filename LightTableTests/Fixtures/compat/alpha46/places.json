@@ -1,0 +1,21 @@
+{
+  "backups" : [
+    {
+      "id" : "73d7d31e-ba06-46e0-b68f-181c39eb2934",
+      "name" : "NAS",
+      "root" : {
+        "path" : "/Volumes/NAS"
+      }
+    }
+  ],
+  "lastPersona" : {
+    "anna-ferreira" : "fixture"
+  },
+  "lightCraft" : {
+    "app" : "/Applications/LightCraft.app",
+    "cli" : "/opt/homebrew/bin/lightcraft-cli",
+    "lightroom" : "Adobe Lightroom Classic",
+    "port" : 7980
+  },
+  "version" : 1
+}

@@ -1,0 +1,19 @@
+{
+  "addedLater": {
+    "meaning": "a field a newer LightTable writes"
+  },
+  "documents": [
+    {
+      "file": "Model release.pdf",
+      "gallery": "NEON",
+      "id": "doc-00000001",
+      "sent": "2026-06-09",
+      "signed": "2026-06-09",
+      "status": "signed",
+      "title": "Model release",
+      "title_from_file": false,
+      "type": "contract"
+    }
+  ],
+  "version": 99
+}

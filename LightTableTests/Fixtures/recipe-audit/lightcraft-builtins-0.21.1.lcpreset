@@ -1,0 +1,1004 @@
+{
+ "format": "lightcraft.preset",
+ "presets": [
+  {
+   "group": "LC Color",
+   "id": "audit.warm-glow",
+   "name": "Warm Glow",
+   "settings": {
+    "color": {
+     "vibrance": 18.0
+    },
+    "light": {
+     "contrast": 8.0,
+     "shadows": 12.0
+    },
+    "treatment": "color",
+    "wb": {
+     "mode": "custom",
+     "temp": 7200.0,
+     "tint": 8.0
+    }
+   }
+  },
+  {
+   "group": "LC Color",
+   "id": "audit.cool-morning",
+   "name": "Cool Morning",
+   "settings": {
+    "color": {
+     "vibrance": 10.0
+    },
+    "grading": {
+     "shadows": {
+      "hue": 215.0,
+      "lum": 0.0,
+      "sat": 12.0
+     }
+    },
+    "light": {
+     "highlights": -20.0
+    },
+    "treatment": "color",
+    "wb": {
+     "mode": "custom",
+     "temp": 5600.0,
+     "tint": -4.0
+    }
+   }
+  },
+  {
+   "group": "LC Color",
+   "id": "audit.teal-orange",
+   "name": "Teal & Orange",
+   "settings": {
+    "color": {
+     "vibrance": 12.0
+    },
+    "grading": {
+     "balance": 10.0,
+     "highlights": {
+      "hue": 35.0,
+      "lum": 0.0,
+      "sat": 22.0
+     },
+     "shadows": {
+      "hue": 195.0,
+      "lum": 0.0,
+      "sat": 28.0
+     }
+    },
+    "light": {
+     "contrast": 14.0
+    },
+    "treatment": "color"
+   }
+  },
+  {
+   "group": "LC Color",
+   "id": "audit.vivid-pop",
+   "name": "Vivid Pop",
+   "settings": {
+    "color": {
+     "saturation": 8.0,
+     "vibrance": 40.0
+    },
+    "effects": {
+     "clarity": 12.0
+    },
+    "light": {
+     "blacks": -10.0,
+     "contrast": 18.0,
+     "whites": 10.0
+    },
+    "treatment": "color"
+   }
+  },
+  {
+   "group": "LC Color",
+   "id": "audit.soft-pastel",
+   "name": "Soft Pastel",
+   "settings": {
+    "color": {
+     "saturation": -18.0,
+     "vibrance": 10.0
+    },
+    "curve": {
+     "shadows": 25.0
+    },
+    "light": {
+     "blacks": 20.0,
+     "contrast": -25.0,
+     "highlights": -30.0,
+     "shadows": 35.0
+    },
+    "treatment": "color"
+   }
+  },
+  {
+   "group": "LC Film",
+   "id": "audit.faded-matte",
+   "name": "Faded Matte",
+   "settings": {
+    "color": {
+     "saturation": -12.0
+    },
+    "curve": {
+     "highlights": -15.0,
+     "shadows": 40.0
+    },
+    "grain": {
+     "amount": 18.0,
+     "roughness": 50.0,
+     "size": 25.0
+    },
+    "light": {
+     "contrast": -10.0
+    },
+    "treatment": "color"
+   }
+  },
+  {
+   "group": "LC Film",
+   "id": "audit.warm-film",
+   "name": "Warm Film",
+   "settings": {
+    "curve": {
+     "shadows": 22.0
+    },
+    "grading": {
+     "highlights": {
+      "hue": 45.0,
+      "lum": 0.0,
+      "sat": 15.0
+     }
+    },
+    "grain": {
+     "amount": 22.0,
+     "roughness": 55.0,
+     "size": 30.0
+    },
+    "treatment": "color",
+    "vignette": {
+     "amount": -12.0
+    },
+    "wb": {
+     "mode": "custom",
+     "temp": 6900.0,
+     "tint": 5.0
+    }
+   }
+  },
+  {
+   "group": "LC Film",
+   "id": "audit.muted-film",
+   "name": "Muted Film",
+   "settings": {
+    "color": {
+     "saturation": -25.0,
+     "vibrance": 5.0
+    },
+    "curve": {
+     "shadows": 18.0
+    },
+    "grain": {
+     "amount": 15.0
+    },
+    "light": {
+     "contrast": 10.0
+    },
+    "treatment": "color"
+   }
+  },
+  {
+   "group": "LC B&W",
+   "id": "audit.bw-high-contrast",
+   "name": "High Contrast B&W",
+   "settings": {
+    "bw_mix": {
+     "blue": -30.0,
+     "red": 15.0
+    },
+    "effects": {
+     "clarity": 20.0
+    },
+    "light": {
+     "blacks": -25.0,
+     "contrast": 45.0,
+     "whites": 20.0
+    },
+    "treatment": "bw"
+   }
+  },
+  {
+   "group": "LC B&W",
+   "id": "audit.bw-soft",
+   "name": "Soft B&W",
+   "settings": {
+    "curve": {
+     "shadows": 15.0
+    },
+    "light": {
+     "contrast": -15.0,
+     "shadows": 25.0
+    },
+    "treatment": "bw"
+   }
+  },
+  {
+   "group": "LC B&W",
+   "id": "audit.bw-selenium",
+   "name": "Selenium Tone",
+   "settings": {
+    "grading": {
+     "highlights": {
+      "hue": 40.0,
+      "lum": 0.0,
+      "sat": 10.0
+     },
+     "shadows": {
+      "hue": 285.0,
+      "lum": 0.0,
+      "sat": 18.0
+     }
+    },
+    "light": {
+     "contrast": 20.0
+    },
+    "treatment": "bw"
+   }
+  },
+  {
+   "group": "LC Landscape",
+   "id": "audit.crisp-landscape",
+   "name": "Crisp Landscape",
+   "settings": {
+    "color": {
+     "vibrance": 25.0
+    },
+    "effects": {
+     "clarity": 22.0,
+     "dehaze": 12.0,
+     "texture": 15.0
+    },
+    "light": {
+     "contrast": 12.0,
+     "highlights": -45.0,
+     "shadows": 30.0
+    },
+    "treatment": "color"
+   }
+  },
+  {
+   "group": "LC Landscape",
+   "id": "audit.golden-hour",
+   "name": "Golden Hour",
+   "settings": {
+    "grading": {
+     "highlights": {
+      "hue": 38.0,
+      "lum": 5.0,
+      "sat": 25.0
+     }
+    },
+    "light": {
+     "highlights": -35.0,
+     "shadows": 20.0
+    },
+    "treatment": "color",
+    "vignette": {
+     "amount": -15.0
+    },
+    "wb": {
+     "mode": "custom",
+     "temp": 7600.0,
+     "tint": 12.0
+    }
+   }
+  },
+  {
+   "group": "LC Landscape",
+   "id": "audit.blue-hour",
+   "name": "Blue Hour Boost",
+   "settings": {
+    "light": {
+     "exposure": 0.2,
+     "shadows": 25.0
+    },
+    "mixer": {
+     "blue": {
+      "hue": 0.0,
+      "lum": 0.0,
+      "sat": 25.0
+     },
+     "purple": {
+      "hue": 0.0,
+      "lum": 0.0,
+      "sat": 15.0
+     }
+    },
+    "treatment": "color",
+    "wb": {
+     "mode": "custom",
+     "temp": 5200.0,
+     "tint": 6.0
+    }
+   }
+  },
+  {
+   "group": "LC Portrait",
+   "id": "audit.soft-skin",
+   "name": "Soft Skin",
+   "settings": {
+    "effects": {
+     "clarity": -10.0,
+     "texture": -25.0
+    },
+    "light": {
+     "contrast": -5.0,
+     "shadows": 15.0
+    },
+    "mixer": {
+     "orange": {
+      "hue": 0.0,
+      "lum": 10.0,
+      "sat": -8.0
+     }
+    },
+    "treatment": "color"
+   }
+  },
+  {
+   "group": "LC Portrait",
+   "id": "audit.bright-airy",
+   "name": "Bright & Airy",
+   "settings": {
+    "color": {
+     "saturation": -8.0,
+     "vibrance": 8.0
+    },
+    "light": {
+     "contrast": -15.0,
+     "exposure": 0.45,
+     "highlights": -40.0,
+     "shadows": 40.0,
+     "whites": 15.0
+    },
+    "treatment": "color"
+   }
+  },
+  {
+   "group": "LC Style",
+   "id": "audit.moody",
+   "name": "Moody",
+   "settings": {
+    "color": {
+     "saturation": -20.0
+    },
+    "grading": {
+     "shadows": {
+      "hue": 200.0,
+      "lum": -5.0,
+      "sat": 15.0
+     }
+    },
+    "light": {
+     "blacks": -15.0,
+     "contrast": 20.0,
+     "exposure": -0.3,
+     "highlights": -30.0
+    },
+    "treatment": "color",
+    "vignette": {
+     "amount": -30.0
+    }
+   }
+  },
+  {
+   "group": "LC Style",
+   "id": "audit.cinematic",
+   "name": "Cinematic",
+   "settings": {
+    "curve": {
+     "highlights": -10.0,
+     "shadows": 20.0
+    },
+    "grading": {
+     "highlights": {
+      "hue": 30.0,
+      "lum": 0.0,
+      "sat": 18.0
+     },
+     "shadows": {
+      "hue": 190.0,
+      "lum": 0.0,
+      "sat": 25.0
+     }
+    },
+    "light": {
+     "contrast": 15.0
+    },
+    "treatment": "color",
+    "vignette": {
+     "amount": -20.0
+    }
+   }
+  },
+  {
+   "group": "LC Portrait",
+   "id": "audit.moody-portrait",
+   "name": "Moody Portrait",
+   "settings": {
+    "color": {
+     "saturation": -15.0
+    },
+    "light": {
+     "blacks": -12.0,
+     "contrast": 20.0,
+     "exposure": -0.25,
+     "highlights": -30.0
+    },
+    "mixer": {
+     "orange": {
+      "sat": 6.0
+     }
+    },
+    "treatment": "color",
+    "vignette": {
+     "amount": -25.0,
+     "midpoint": 40.0
+    }
+   }
+  },
+  {
+   "group": "LC Portrait",
+   "id": "audit.golden-glow",
+   "name": "Golden Glow",
+   "settings": {
+    "effects": {
+     "clarity": -8.0
+    },
+    "grading": {
+     "highlights": {
+      "hue": 40.0,
+      "lum": 0.0,
+      "sat": 18.0
+     },
+     "midtones": {
+      "hue": 35.0,
+      "lum": 0.0,
+      "sat": 8.0
+     }
+    },
+    "light": {
+     "shadows": 15.0
+    },
+    "treatment": "color"
+   }
+  },
+  {
+   "group": "LC Portrait",
+   "id": "audit.clean-studio",
+   "name": "Clean Studio",
+   "settings": {
+    "color": {
+     "vibrance": 5.0
+    },
+    "effects": {
+     "texture": -10.0
+    },
+    "light": {
+     "blacks": -8.0,
+     "contrast": 10.0,
+     "whites": 15.0
+    },
+    "treatment": "color"
+   }
+  },
+  {
+   "group": "LC Landscape",
+   "id": "audit.crisp-vista",
+   "name": "Crisp Vista",
+   "settings": {
+    "color": {
+     "vibrance": 20.0
+    },
+    "effects": {
+     "clarity": 18.0,
+     "dehaze": 15.0,
+     "texture": 12.0
+    },
+    "light": {
+     "contrast": 12.0,
+     "highlights": -25.0,
+     "shadows": 18.0
+    },
+    "treatment": "color"
+   }
+  },
+  {
+   "group": "LC Landscape",
+   "id": "audit.deep-sky",
+   "name": "Deep Sky",
+   "settings": {
+    "effects": {
+     "dehaze": 10.0
+    },
+    "light": {
+     "highlights": -30.0
+    },
+    "mixer": {
+     "aqua": {
+      "lum": -10.0
+     },
+     "blue": {
+      "lum": -25.0,
+      "sat": 15.0
+     }
+    },
+    "treatment": "color"
+   }
+  },
+  {
+   "group": "LC Landscape",
+   "id": "audit.lush-greens",
+   "name": "Lush Greens",
+   "settings": {
+    "color": {
+     "vibrance": 12.0
+    },
+    "effects": {
+     "clarity": 8.0
+    },
+    "mixer": {
+     "green": {
+      "hue": 12.0,
+      "lum": 8.0,
+      "sat": 18.0
+     },
+     "yellow": {
+      "hue": 10.0,
+      "sat": 10.0
+     }
+    },
+    "treatment": "color"
+   }
+  },
+  {
+   "group": "LC Landscape",
+   "id": "audit.desert-warmth",
+   "name": "Desert Warmth",
+   "settings": {
+    "grading": {
+     "highlights": {
+      "hue": 38.0,
+      "lum": 0.0,
+      "sat": 12.0
+     }
+    },
+    "light": {
+     "contrast": 10.0
+    },
+    "mixer": {
+     "blue": {
+      "sat": -10.0
+     },
+     "orange": {
+      "lum": 5.0,
+      "sat": 15.0
+     },
+     "yellow": {
+      "hue": -8.0,
+      "sat": 10.0
+     }
+    },
+    "treatment": "color"
+   }
+  },
+  {
+   "group": "LC Landscape",
+   "id": "audit.misty-morning",
+   "name": "Misty Morning",
+   "settings": {
+    "color": {
+     "saturation": -10.0
+    },
+    "effects": {
+     "clarity": -12.0,
+     "dehaze": -18.0
+    },
+    "grading": {
+     "shadows": {
+      "hue": 210.0,
+      "lum": 0.0,
+      "sat": 10.0
+     }
+    },
+    "light": {
+     "contrast": -18.0,
+     "highlights": -10.0
+    },
+    "treatment": "color"
+   }
+  },
+  {
+   "group": "LC Urban",
+   "id": "audit.gritty-street",
+   "name": "Gritty Street",
+   "settings": {
+    "color": {
+     "saturation": -30.0
+    },
+    "effects": {
+     "clarity": 35.0,
+     "texture": 20.0
+    },
+    "light": {
+     "blacks": -15.0,
+     "contrast": 25.0
+    },
+    "treatment": "color",
+    "vignette": {
+     "amount": -18.0
+    }
+   }
+  },
+  {
+   "group": "LC Urban",
+   "id": "audit.neon-night",
+   "name": "Neon Night",
+   "settings": {
+    "color": {
+     "vibrance": 15.0
+    },
+    "grading": {
+     "shadows": {
+      "hue": 250.0,
+      "lum": 0.0,
+      "sat": 15.0
+     }
+    },
+    "light": {
+     "blacks": -12.0,
+     "contrast": 18.0
+    },
+    "mixer": {
+     "aqua": {
+      "sat": 15.0
+     },
+     "blue": {
+      "sat": 12.0
+     },
+     "magenta": {
+      "sat": 20.0
+     },
+     "purple": {
+      "sat": 18.0
+     }
+    },
+    "treatment": "color"
+   }
+  },
+  {
+   "group": "LC Urban",
+   "id": "audit.concrete-cool",
+   "name": "Concrete Cool",
+   "settings": {
+    "color": {
+     "saturation": -20.0
+    },
+    "effects": {
+     "clarity": 15.0
+    },
+    "grading": {
+     "highlights": {
+      "hue": 200.0,
+      "lum": 0.0,
+      "sat": 6.0
+     },
+     "shadows": {
+      "hue": 205.0,
+      "lum": 0.0,
+      "sat": 14.0
+     }
+    },
+    "light": {
+     "contrast": 12.0
+    },
+    "treatment": "color"
+   }
+  },
+  {
+   "group": "LC Urban",
+   "id": "audit.faded-urban",
+   "name": "Faded Urban",
+   "settings": {
+    "color": {
+     "saturation": -22.0
+    },
+    "curve": {
+     "shadows": 30.0
+    },
+    "grain": {
+     "amount": 12.0,
+     "roughness": 45.0,
+     "size": 25.0
+    },
+    "light": {
+     "contrast": -8.0
+    },
+    "treatment": "color"
+   }
+  },
+  {
+   "group": "LC Food",
+   "id": "audit.fresh-bright",
+   "name": "Fresh & Bright",
+   "settings": {
+    "color": {
+     "vibrance": 22.0
+    },
+    "effects": {
+     "texture": 15.0
+    },
+    "light": {
+     "exposure": 0.25,
+     "shadows": 20.0,
+     "whites": 10.0
+    },
+    "treatment": "color"
+   }
+  },
+  {
+   "group": "LC Food",
+   "id": "audit.warm-table",
+   "name": "Warm Table",
+   "settings": {
+    "grading": {
+     "midtones": {
+      "hue": 32.0,
+      "lum": 0.0,
+      "sat": 10.0
+     }
+    },
+    "light": {
+     "contrast": 8.0
+    },
+    "mixer": {
+     "orange": {
+      "sat": 10.0
+     },
+     "red": {
+      "sat": 8.0
+     }
+    },
+    "treatment": "color"
+   }
+  },
+  {
+   "group": "LC Food",
+   "id": "audit.dark-moody-food",
+   "name": "Dark & Moody",
+   "settings": {
+    "effects": {
+     "texture": 18.0
+    },
+    "light": {
+     "blacks": -15.0,
+     "contrast": 22.0,
+     "exposure": -0.3,
+     "highlights": -20.0
+    },
+    "treatment": "color",
+    "vignette": {
+     "amount": -22.0
+    }
+   }
+  },
+  {
+   "group": "LC Seasons",
+   "id": "audit.autumn-gold",
+   "name": "Autumn Gold",
+   "settings": {
+    "grading": {
+     "highlights": {
+      "hue": 40.0,
+      "lum": 0.0,
+      "sat": 10.0
+     }
+    },
+    "mixer": {
+     "green": {
+      "hue": -30.0,
+      "sat": -10.0
+     },
+     "orange": {
+      "sat": 18.0
+     },
+     "yellow": {
+      "hue": -15.0,
+      "sat": 15.0
+     }
+    },
+    "treatment": "color"
+   }
+  },
+  {
+   "group": "LC Seasons",
+   "id": "audit.winter-blue",
+   "name": "Winter Blue",
+   "settings": {
+    "color": {
+     "saturation": -12.0
+    },
+    "grading": {
+     "highlights": {
+      "hue": 205.0,
+      "lum": 0.0,
+      "sat": 8.0
+     },
+     "shadows": {
+      "hue": 215.0,
+      "lum": 0.0,
+      "sat": 18.0
+     }
+    },
+    "light": {
+     "whites": 12.0
+    },
+    "treatment": "color"
+   }
+  },
+  {
+   "group": "LC Seasons",
+   "id": "audit.spring-fresh",
+   "name": "Spring Fresh",
+   "settings": {
+    "color": {
+     "vibrance": 15.0
+    },
+    "light": {
+     "shadows": 15.0
+    },
+    "mixer": {
+     "green": {
+      "hue": 10.0,
+      "lum": 10.0,
+      "sat": 12.0
+     },
+     "magenta": {
+      "sat": 10.0
+     }
+    },
+    "treatment": "color"
+   }
+  },
+  {
+   "group": "LC Seasons",
+   "id": "audit.summer-haze",
+   "name": "Summer Haze",
+   "settings": {
+    "curve": {
+     "shadows": 18.0
+    },
+    "effects": {
+     "dehaze": -12.0
+    },
+    "grading": {
+     "highlights": {
+      "hue": 45.0,
+      "lum": 0.0,
+      "sat": 14.0
+     }
+    },
+    "light": {
+     "contrast": -10.0
+    },
+    "treatment": "color"
+   }
+  },
+  {
+   "group": "LC Vintage",
+   "id": "audit.instant-70s",
+   "name": "Instant \u201970s",
+   "settings": {
+    "color": {
+     "saturation": -10.0
+    },
+    "curve": {
+     "highlights": -18.0,
+     "shadows": 28.0
+    },
+    "grading": {
+     "highlights": {
+      "hue": 45.0,
+      "lum": 0.0,
+      "sat": 18.0
+     },
+     "shadows": {
+      "hue": 170.0,
+      "lum": 0.0,
+      "sat": 14.0
+     }
+    },
+    "grain": {
+     "amount": 20.0,
+     "roughness": 55.0,
+     "size": 30.0
+    },
+    "treatment": "color",
+    "vignette": {
+     "amount": -15.0
+    }
+   }
+  },
+  {
+   "group": "LC Vintage",
+   "id": "audit.cross-process",
+   "name": "Cross Process",
+   "settings": {
+    "color": {
+     "saturation": 10.0
+    },
+    "grading": {
+     "highlights": {
+      "hue": 60.0,
+      "lum": 0.0,
+      "sat": 25.0
+     },
+     "shadows": {
+      "hue": 230.0,
+      "lum": 0.0,
+      "sat": 25.0
+     }
+    },
+    "light": {
+     "contrast": 22.0
+    },
+    "treatment": "color"
+   }
+  },
+  {
+   "group": "LC Vintage",
+   "id": "audit.bleach-bypass",
+   "name": "Bleach Bypass",
+   "settings": {
+    "color": {
+     "saturation": -40.0
+    },
+    "effects": {
+     "clarity": 15.0
+    },
+    "light": {
+     "contrast": 35.0,
+     "highlights": -15.0
+    },
+    "treatment": "color"
+   }
+  },
+  {
+   "group": "LC B&W",
+   "id": "audit.bw-sepia",
+   "name": "Sepia Tone",
+   "settings": {
+    "curve": {
+     "shadows": 10.0
+    },
+    "grading": {
+     "highlights": {
+      "hue": 42.0,
+      "lum": 0.0,
+      "sat": 18.0
+     },
+     "shadows": {
+      "hue": 32.0,
+      "lum": 0.0,
+      "sat": 22.0
+     }
+    },
+    "treatment": "bw"
+   }
+  }
+ ],
+ "version": 1
+}

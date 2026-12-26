@@ -1,0 +1,28 @@
+{
+  "backups" : [
+    {
+      "destination" : "3b0f6c2e-0000-4000-8000-000000000032",
+      "folderCreated" : true,
+      "name" : "Backup drive",
+      "path" : "/Volumes/Backup/Fixture/2026-11-14 Harbour/Originals",
+      "state" : "pending"
+    }
+  ],
+  "client" : null,
+  "content" : null,
+  "created" : "2026-11-14T09:00:00Z",
+  "finalsPath" : "/Users/fixture/Finals/2026-11-14 Harbour/Finals",
+  "galleries" : [
+    {
+      "folder" : "Finals",
+      "sidecar" : "Finals/gallery.json"
+    }
+  ],
+  "id" : "0a0b0c0d-0000-4000-8000-000000000032",
+  "kind" : "portfolio",
+  "name" : "2026-11-14 Harbour",
+  "notes" : "",
+  "persona" : "fixture",
+  "photoDumpPath" : "/Users/fixture/Photo Dump/2026-11-14 Harbour",
+  "version" : 1
+}

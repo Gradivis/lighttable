@@ -1,0 +1,50 @@
+{
+  "flags" : {
+    "deletion" : {
+      "files" : {
+        "2026-11-14/IMG_0007.CR3" : {
+          "flagged" : "2026-11-15T16:00:00Z"
+        }
+      },
+      "folder" : "/Users/fixture/RAW Workbench/2026-11-14 Harbour",
+      "label" : "Flagged for deletion",
+      "updated" : "2026-11-15T16:00:00Z"
+    }
+  },
+  "photos" : {
+    "finals" : {
+      "IMG_0142.jpg" : {
+        "content" : [
+          "nudity"
+        ],
+        "rating" : 5
+      }
+    },
+    "originals" : {
+      "2026-11-14/IMG_0142.CR3" : {
+        "content" : [
+          "nudity",
+          "sexual"
+        ],
+        "rating" : 4
+      },
+      "2026-11-14/IMG_0150.CR3" : {
+        "rating" : 2
+      }
+    }
+  },
+  "photoshoot" : "0a0b0c0d-0000-4000-8000-000000000057",
+  "stages" : {
+    "editing" : {
+      "files" : {
+        "2026-11-14/IMG_0142.CR3" : {
+          "selected" : "2026-11-15T12:00:00Z"
+        }
+      },
+      "folder" : "/Users/fixture/RAW Workbench/2026-11-14 Harbour",
+      "label" : "Selected for editing",
+      "updated" : "2026-11-15T12:00:00Z"
+    }
+  },
+  "version" : 1
+}

@@ -1,0 +1,71 @@
+{
+  "artemisDevPublish" : false,
+  "artemisEnabled" : true,
+  "exportCredits" : {
+    "dinidh" : {
+      "artistName" : "Fixture Artist",
+      "copyrightTemplate" : "© {year} Fixture Artist",
+      "website" : "example.com"
+    }
+  },
+  "exportDestinations" : {
+    "" : "/Volumes/Exports/No Persona",
+    "dinidh" : "/Volumes/Exports/Dinidh"
+  },
+  "favouriteTools" : [
+    "basic/tone",
+    "gone/old-group"
+  ],
+  "forgottenPhotoshoots" : [
+    "/Volumes/Old/Forgotten Shoot"
+  ],
+  "galleryBookmarks" : [
+
+  ],
+  "lastAppVersion" : "0.1-1",
+  "migratedFromDefaults" : true,
+  "migratedSettingsFromDefaults" : true,
+  "panelLayout" : {
+    "collapsed" : [
+      "photo"
+    ],
+    "heights" : {
+      "presets" : 360
+    },
+    "left" : [
+      "edit"
+    ],
+    "right" : [
+      "photo",
+      "presets"
+    ],
+    "version" : 1
+  },
+  "photoshootBookmarks" : [
+
+  ],
+  "profileFavourites" : [
+    "lc.mono",
+    "gone.profile"
+  ],
+  "profileRecent" : [
+    "lc.color"
+  ],
+  "registrationIDs" : {
+    "/Users/Shared" : "fixture-id"
+  },
+  "settingsICloudPath" : "LightTable/Settings",
+  "showDemo" : false,
+  "ui" : {
+    "LightTable.editPanelShown" : true,
+    "LightTable.embeddedEngine" : false,
+    "LightTable.neuralBrush" : false,
+    "LightTable.superLoupe" : false,
+    "gallerySort" : "client",
+    "photoGridSize" : 400,
+    "photoshootSort" : "shootDate",
+    "presetsViewMode" : "list",
+    "tileSize" : 260
+  },
+  "version" : 1
+}

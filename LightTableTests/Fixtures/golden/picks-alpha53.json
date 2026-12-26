@@ -1,0 +1,41 @@
+{
+  "flags" : {
+    "deletion" : {
+      "files" : {
+        "2026-11-15/B.CR3" : {
+          "flagged" : "2025-11-15T09:46:40Z"
+        }
+      },
+      "folder" : "<ORIGINALS>",
+      "label" : "Flagged for deletion",
+      "updated" : "2025-11-15T09:46:40Z"
+    }
+  },
+  "photoshoot" : "<PHOTOSHOOT>",
+  "stages" : {
+    "editing" : {
+      "files" : {
+        "2026-11-15/A.CR3" : {
+          "selected" : "2025-11-15T09:46:40Z"
+        },
+        "2026-11-15/B.CR3" : {
+          "selected" : "2025-11-15T09:46:40Z"
+        }
+      },
+      "folder" : "<ORIGINALS>",
+      "label" : "Selected for editing",
+      "updated" : "2025-11-15T09:46:40Z"
+    },
+    "finals" : {
+      "files" : {
+        "Rooftops-01.jpg" : {
+          "selected" : "2025-11-15T09:46:40Z"
+        }
+      },
+      "folder" : "<FINALS>",
+      "label" : "Selected as final",
+      "updated" : "2025-11-15T09:46:40Z"
+    }
+  },
+  "version" : 1
+}

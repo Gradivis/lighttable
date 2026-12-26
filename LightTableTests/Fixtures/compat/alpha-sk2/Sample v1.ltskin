@@ -1,0 +1,16 @@
+{
+  "format": "lighttable-skin",
+  "version": 1,
+  "manifest": { "name": "Sample v1", "author": "Fixture", "version": "0.1", "licence": "CC0-1.0", "homepage": "https://example.org" },
+  "colours": {
+    "well": { "light": 0.95, "dark": "#141414" },
+    "accent": { "light": "#0A84FF", "dark": [0.04, 0.52, 1] },
+    "loupe": 0.02,
+    "future": "#123456"
+  },
+  "type": { "body": { "size": 14, "weight": "medium" }, "panelTitleSize": 13 },
+  "radii": { "corner": 7 },
+  "motion": { "duration": 0.3 },
+  "sounds": { "click": "tick.aiff" },
+  "panelLayout": { "version": 1, "arrangement": 2, "left": ["photo", "edit"], "right": ["navigator", "histogram", "vectorscope", "presets"], "heights": {}, "collapsed": ["histogram"] }
+}

@@ -1,0 +1,53 @@
+{
+  "photos": {
+    "finals": {
+      "5DM03664.jpg": {
+        "rights": {
+          "channels": [
+            "marketplace",
+            "agencia"
+          ],
+          "webshop": true
+        },
+        "zzLater": {
+          "at": "photos.finals.0"
+        }
+      }
+    },
+    "originals": {
+      "2026-11-21/5DM03664.CR2": {
+        "content": [
+          "nsfw"
+        ],
+        "preset": {
+          "applied": "2026-12-01T11:00:00Z",
+          "name": "Neon softness"
+        },
+        "rating": 5,
+        "zzLater": {
+          "at": "photos.originals.rated"
+        }
+      },
+      "2026-11-21/5DM03665.CR2": {
+        "rating": 2
+      }
+    }
+  },
+  "photoshoot": "6f1c2a10-0000-4000-8000-000000000301",
+  "stages": {
+    "editing": {
+      "files": {
+        "2026-11-21/5DM03664.CR2": {
+          "selected": "2026-12-01T10:13:20Z"
+        }
+      },
+      "zzLater": {
+        "at": "stages.editing"
+      }
+    }
+  },
+  "version": 1,
+  "zzLater": {
+    "at": "top"
+  }
+}

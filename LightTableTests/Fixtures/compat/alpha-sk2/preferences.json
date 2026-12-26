@@ -1,0 +1,4 @@
+{
+  "version": 1,
+  "appearance": { "glitchEnabled": true, "glitchIntensity": 1, "glitchyButtons": false, "backgroundLightness": 0, "panelLightness": 0, "sidebarLightness": 0, "roomyControls": false, "warningHex": "#FFFFFF", "skinFile": "Sample v1.ltskin" }
+}

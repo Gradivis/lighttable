@@ -1,0 +1,86 @@
+{
+  "images" : {
+    "5f1d7a3c9e2b4d6f8a0c1e3b5d7f9a1c3e5b7d9f1a3c5e7b9d1f3a5c7e9b1d3f" : {
+      "current" : "8f2c4e6a-1b3d-4f5a-9c7e-2d4b6f8a0c1e",
+      "deleted" : {
+        "0a1b2c3d-4e5f-4a6b-8c7d-9e0f1a2b3c4d" : {
+          "basedOn" : "main",
+          "basedOnName" : "Main",
+          "created" : "2026-12-02T09:00:00Z",
+          "deletedAt" : "2026-12-03T11:00:00Z",
+          "document" : "{\"light\":{\"exposure\":0.2},\"profile\":{\"id\":\"lc.color\"}}",
+          "lastPreset" : null,
+          "modified" : null,
+          "name" : "Too dark",
+          "neuralStrokes" : null,
+          "revision" : 0,
+          "superDenoise" : null
+        }
+      },
+      "mainName" : "Marketplace",
+      "order" : [
+        "main",
+        "8f2c4e6a-1b3d-4f5a-9c7e-2d4b6f8a0c1e",
+        "c3d5e7f9-2a4b-4c6d-8e0f-1a3b5c7d9e1f"
+      ],
+      "paths" : [
+        "/Volumes/RAW Workbench/IL/2026-11-21 Shoot/2026-11-21/5DM03933.CR2"
+      ],
+      "versions" : {
+        "8f2c4e6a-1b3d-4f5a-9c7e-2d4b6f8a0c1e" : {
+          "basedOn" : "main",
+          "basedOnName" : "Marketplace",
+          "created" : "2026-12-03T10:00:00Z",
+          "document" : "{\"crop\":{\"geometry\":{\"angle\":0,\"rect\":{\"x0\":0.1,\"x1\":0.9,\"y0\":0,\"y1\":1}}},\"light\":{\"blacks\":12,\"exposure\":0.4},\"profile\":{\"id\":\"lc.color\"}}",
+          "lastPreset" : {
+            "id" : "soft-lift",
+            "name" : "Soft lift"
+          },
+          "modified" : "2026-12-03T10:05:00Z",
+          "name" : "Agencia",
+          "neuralStrokes" : "{\"strokes\":[],\"version\":1}",
+          "revision" : 7,
+          "superDenoise" : "{\"amount\":40,\"on\":true}"
+        },
+        "c3d5e7f9-2a4b-4c6d-8e0f-1a3b5c7d9e1f" : {
+          "basedOn" : "8f2c4e6a-1b3d-4f5a-9c7e-2d4b6f8a0c1e",
+          "basedOnName" : "Agencia",
+          "created" : "2026-12-03T12:00:00Z",
+          "document" : "{\"color\":{\"saturation\":-100},\"profile\":{\"id\":\"lc.mono\"}}",
+          "lastPreset" : null,
+          "modified" : null,
+          "name" : "B&W",
+          "neuralStrokes" : null,
+          "revision" : 0,
+          "superDenoise" : null
+        }
+      }
+    },
+    "path:/Volumes/RAW Workbench/IL/2026-11-21 Shoot/2026-11-21/5DM03940.CR2" : {
+      "current" : "main",
+      "mainName" : "Main",
+      "order" : [
+        "main",
+        "e1f2a3b4-c5d6-4e7f-8a9b-0c1d2e3f4a5b"
+      ],
+      "paths" : [
+        "/Volumes/RAW Workbench/IL/2026-11-21 Shoot/2026-11-21/5DM03940.CR2"
+      ],
+      "versions" : {
+        "e1f2a3b4-c5d6-4e7f-8a9b-0c1d2e3f4a5b" : {
+          "basedOn" : null,
+          "basedOnName" : null,
+          "created" : "2026-12-04T08:00:00Z",
+          "document" : "{\"profile\":{\"id\":\"lc.color\"}}",
+          "lastPreset" : null,
+          "modified" : null,
+          "name" : "From the original",
+          "neuralStrokes" : null,
+          "revision" : 0,
+          "superDenoise" : null
+        }
+      }
+    }
+  },
+  "version" : 1
+}

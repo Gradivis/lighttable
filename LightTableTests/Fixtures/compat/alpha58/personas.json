@@ -1,0 +1,48 @@
+{
+  "aliases" : {
+
+  },
+  "migratedFromSettings" : false,
+  "personas" : [
+    {
+      "accentHex" : "#2F8F86",
+      "businessName" : "Fixture Persona",
+      "categories" : [
+        {
+          "id" : "wedding",
+          "name" : "Wedding",
+          "subgroups" : [
+
+          ]
+        },
+        {
+          "id" : "nova nights",
+          "name" : "Nova Nights",
+          "subgroups" : [
+            "Nimbus",
+            "Bay Red"
+          ]
+        }
+      ],
+      "coverFile" : "",
+      "id" : "fixture",
+      "isExample" : false,
+      "logoFile" : "",
+      "name" : "Fixture Persona",
+      "releaseFormFile" : "",
+      "server" : {
+        "devAddress" : "",
+        "devPath" : "",
+        "host" : "",
+        "keyPath" : "",
+        "livePath" : "",
+        "port" : 22,
+        "siteAddress" : "",
+        "user" : ""
+      },
+      "tagline" : ""
+    }
+  ],
+  "shortKeyChecked" : true,
+  "version" : 1
+}

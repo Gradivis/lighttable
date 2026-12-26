@@ -1,0 +1,34 @@
+{
+  "photos" : {
+    "7d1e2f3a4b5c6d7e8f9a0b1c2d3e4f5a6b7c8d9e0f1a2b3c4d5e6f7a8b9c0d1e" : {
+      "licences" : [
+        {
+          "created" : "2026-12-01T10:00:00Z",
+          "customer" : {
+            "id" : "acme-studio",
+            "kind" : "client"
+          },
+          "id" : "0a1b2c3d-0000-4000-8000-0000000vc1d1",
+          "type" : "Editorial"
+        },
+        {
+          "created" : "2026-12-04T10:00:00Z",
+          "customer" : {
+            "id" : "acme-studio",
+            "kind" : "client"
+          },
+          "id" : "0a1b2c3d-0000-4000-8000-0000000vc1d2",
+          "type" : "Commercial",
+          "version" : {
+            "id" : "5b8e2c1a-0000-4000-8000-00000000a1c0",
+            "name" : "Agencia"
+          }
+        }
+      ],
+      "paths" : [
+        "/Users/someone/Photoshoots/Rooftops/photos/5DM03933.CR2"
+      ]
+    }
+  },
+  "version" : 1
+}

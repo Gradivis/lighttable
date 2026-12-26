@@ -1,0 +1,14 @@
+{
+  "files": {
+    "Records/Photoshoots/6f1c2a10-0000-4000-8000-000000000301/picks.json": {
+      "destination": "/Users/fixture/Photography/IL/Storage test/picks.json",
+      "modified": 1764756000.0,
+      "sha256": "dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+      "size": 512
+    }
+  },
+  "generation": 1,
+  "pending": [],
+  "removals": [],
+  "version": 1
+}
